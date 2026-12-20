@@ -1,0 +1,17 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3",
+  "task": "t2va",
+  "prompt": "Create a 4-second 16:9 video. Photorealistic live-action video, a single continuous shot, no cuts or time jumps. Fixed medium-wide camera at adult chest height. Show the full scene and all intended people clearly at the beginning. Natural anatomy, coherent motion, stable faces and clothes, realistic lighting. No text, subtitles, logos, watermarks, or music. Quiet natural location ambience. Location: a paved residential courtyard with potted plants, in soft overcast daylight. Exactly two fictional adult people, BOTH wearing vivid blue shirts. A wears a clearly visible white cap and light beige trousers; B has no hat and wears dark trousers. A stands on the left, watering a potted plant with a small watering can. B stands on the right, lifting a small flowerpot and placing it on a nearby low shelf. Keep their full bodies separately visible. Preserve the white cap on A and no hat on B. No additional people.",
+  "seconds": 4,
+  "conditions": [],
+  "target": {
+    "short_edge": 768,
+    "aspect_ratio": "16:9",
+    "duration_seconds": 4
+  },
+  "num_outputs_per_prompt": 1,
+  "num_inference_steps": 50,
+  "flow_shift": 12.0,
+  "audio_flow_shift": 3.0,
+  "seed": 250133
+}

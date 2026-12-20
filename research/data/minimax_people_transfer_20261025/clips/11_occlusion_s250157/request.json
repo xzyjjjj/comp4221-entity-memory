@@ -1,0 +1,17 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3",
+  "task": "t2va",
+  "prompt": "Create a 8-second 16:9 video. Photorealistic live-action video, a single continuous shot, no cuts or time jumps. Fixed medium-wide camera at adult chest height. Show the full scene and all intended people clearly at the beginning. Natural anatomy, coherent motion, stable faces and clothes, realistic lighting. No text, subtitles, logos, watermarks, or music. Quiet natural location ambience. Location: a cafe entrance with a wide opaque concrete pillar, in bright diffuse daylight. Exactly two fictional adult people of distinct appearances, A in a red jacket and light beige trousers, B in a blue jacket and dark trousers. Both start fully visible on the right of the pillar. Seconds 0-2: A approaches the pillar, B follows at a clear distance. Seconds 2-4: A passes completely behind the opaque pillar and emerges on the left, preserving clothes and appearance. Seconds 4-6: B passes completely behind the pillar and emerges on the same side as A. Seconds 6-8: both continue walking fully visible. The pillar is wide enough to briefly hide each entire person. Keep a fixed camera and show both sides of the pillar throughout. No extra people, no teleportation or simultaneous duplication.",
+  "seconds": 8,
+  "conditions": [],
+  "target": {
+    "short_edge": 768,
+    "aspect_ratio": "16:9",
+    "duration_seconds": 8
+  },
+  "num_outputs_per_prompt": 1,
+  "num_inference_steps": 50,
+  "flow_shift": 12.0,
+  "audio_flow_shift": 3.0,
+  "seed": 250157
+}

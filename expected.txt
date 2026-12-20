@@ -1,0 +1,64 @@
+Table 1 | mean per-video IoU (raw, centered)
+standard 81.98% 80.81%
+leave_park 75.68% 72.78%
+leave_table 69.70% 63.33%
+leave_occlusion 83.99% 82.16%
+leave_sameblue 82.40% 79.99%
+
+Table 2 | PQ, TP/FP/FN, nearby merges
+end_to_end_connected 63.70% 133 30 39 20/40
+end_to_end_embedding 72.01% 158 14 14 7/40
+annotated_foreground_connected 69.27% 141 46 31 19/40
+annotated_foreground_embedding 86.36% 165 2 7 8/40
+
+Table 3 | annotated adjacent, annotated endpoints, predicted adjacent (credit/eligible)
+standard
+raw 118/125 36/36 103/125 (110 predicted pairs usable)
+frame_centered 120/125 34/36 104/125 (110 predicted pairs usable)
+standardized 115/125 30/36 102/125 (110 predicted pairs usable)
+embedding8 115/125 30/36 103/125 (110 predicted pairs usable)
+rgb_hist 122/125 35/36 107/125 (110 predicted pairs usable)
+position 111/125 24/36 99/125 (110 predicted pairs usable)
+crossing
+raw 15/16 2/4 10/16 (10 predicted pairs usable)
+frame_centered 14/16 0/4 10/16 (10 predicted pairs usable)
+standardized 15/16 0/4 10/16 (10 predicted pairs usable)
+embedding8 14/16 2/4 8/16 (10 predicted pairs usable)
+rgb_hist 12/16 2/4 8/16 (10 predicted pairs usable)
+position 12/16 0/4 10/16 (10 predicted pairs usable)
+
+Table 4 | IDTP, IDF1, switches/opportunities, IDTP by scene
+Clip 03 position IDTP 5 of 8 switches 2
+standard position 129 75.00% 11/113 {'empty': 0, 'occlusion': 18, 'park': 22, 'sameblue': 40, 'table': 49}
+Clip 03 anchor IDTP 8 of 8 switches 0
+standard anchor 150 87.21% 7/113 {'empty': 0, 'occlusion': 27, 'park': 35, 'sameblue': 39, 'table': 49}
+Clip 03 memory IDTP 5 of 8 switches 0
+standard memory 147 85.47% 5/113 {'empty': 0, 'occlusion': 20, 'park': 38, 'sameblue': 40, 'table': 49}
+crossing position 13 66.67% 2/12 {'crossing': 13}
+crossing anchor 11 56.41% 5/12 {'crossing': 11}
+crossing memory 18 92.31% 0/12 {'crossing': 18}
+
+Table A2 | token selection and mean video attention over all ranks, layers and steps
+414 -> 294 {1: 92, 2: 202}
+baseline_replay off near_rear near_front
+dose_b0 0.44% near_rear near_front
+dose_b2 2.27% near_rear near_front
+dose_b4 8.54% near_rear near_front
+early_l24_b4 13.41% near_front far_side
+mid_l3_b4 8.63% near_rear near_front
+mid_l5_b4 10.19% near_rear near_front
+full_l5_b4 11.86% near_rear near_front
+early_l24_b2 3.37% near_rear near_front
+early0_8_l24_b4 17.48% near_front far_side
+clean_early_l24_b4 10.91% near_front near_rear
+clean_early_l24_b2 2.66% near_rear near_front
+Full repairs per archived visual review: ['clean_early_l24_b4']
+Appendix B | visible IoU, invisible false-label pixels
+anchor 55.85% 57344
+queue 56.70% 117760
+primary 118 jobs, estimated GPU-hours 85.34
+expansion 60 jobs, estimated GPU-hours 35.37
+exits 12 jobs, estimated GPU-hours 15.78
+Foreground series seconds, peak GiB: 192.16571521526203 12.538877010345459
+Instance elapsed seconds, peak GiB: 22.515129333827645 12.100878238677979
+All comparisons passed.

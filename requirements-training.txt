@@ -1,0 +1,9 @@
+# Optional analysis environment for the research scripts, separate from SGLang.
+numpy
+scipy
+scikit-learn
+pillow
+matplotlib
+opencv-python-headless
+safetensors
+torch==2.11.0

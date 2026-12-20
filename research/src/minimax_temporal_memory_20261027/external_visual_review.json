@@ -1,0 +1,19 @@
+{
+  "reviewer": "assistant visual inspection",
+  "status": "model_visually_reviewed_pending_user_audit",
+  "date": "2026-10-27",
+  "clips": {
+    "49_multi_s261049": {
+      "frames": [0, 26, 53, 80, 106],
+      "identity_check": "ID1 glasses/curly-haired man moves left to right; ID2 ponytail woman moves right to left. All five original/overlay pairs inspected.",
+      "mask_check": "Visible bodies and crossing boundary are consistent at review-sheet resolution. Fine finger/hair boundaries remain approximate."
+    },
+    "27_multi_s261027": {
+      "frames": [0, 26, 53, 80, 106],
+      "identity_check": "ID1 darker-haired bearded man moves left to right; ID2 lighter-haired man moves right to left. All five original/overlay pairs inspected.",
+      "mask_check": "Foreground versus partly occluded person remains separated at frame80. Visible bodies consistent at review-sheet resolution; fine boundaries remain approximate."
+    }
+  },
+  "prediction_outputs_used_for_annotation": false,
+  "human_acceptance_claimed": false
+}

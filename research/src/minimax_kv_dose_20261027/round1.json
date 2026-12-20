@@ -1,0 +1,117 @@
+{
+  "round": "round1",
+  "workers": [
+    [
+      {
+        "name": "dose_b0",
+        "mode": "inject",
+        "segment": 2,
+        "steps": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ],
+        "bias": 0.0
+      },
+      {
+        "name": "dose_b4",
+        "mode": "inject",
+        "segment": 2,
+        "steps": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ],
+        "bias": 4.0
+      }
+    ],
+    [
+      {
+        "name": "baseline_replay",
+        "mode": "baseline",
+        "segment": 2,
+        "steps": []
+      },
+      {
+        "name": "dose_b2",
+        "mode": "inject",
+        "segment": 2,
+        "steps": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ],
+        "bias": 2.0
+      }
+    ]
+  ],
+  "primary_outcome": "actual red/front and blue/rear door exits; artifacts reviewed independently",
+  "control": "same source memory, layer24, steps24-48, seed42; uniform historical-logit bias only",
+  "deadline": "2026-10-28T11:38:00+08:00"
+}

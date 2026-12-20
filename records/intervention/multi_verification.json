@@ -1,0 +1,21 @@
+{
+  "matching_old_layer24_banks": 100,
+  "variants": {
+    "early_l24_b4": {
+      "layer_step_pairs_per_rank": 24,
+      "ranks": 4
+    },
+    "mid_l5_b4": {
+      "layer_step_pairs_per_rank": 125,
+      "ranks": 4
+    },
+    "mid_l3_b4": {
+      "layer_step_pairs_per_rank": 75,
+      "ranks": 4
+    },
+    "full_l5_b4": {
+      "layer_step_pairs_per_rank": 245,
+      "ranks": 4
+    }
+  }
+}

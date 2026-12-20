@@ -1,0 +1,17 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3",
+  "task": "t2va",
+  "prompt": "Create a 4-second 16:9 video. Photorealistic live-action video, a single continuous shot, no cuts or time jumps. Fixed medium-wide camera at adult chest height. Show the full scene and all intended people clearly at the beginning. Natural anatomy, coherent motion, stable faces and clothes, realistic lighting. No text, subtitles, logos, watermarks, or music. Quiet natural location ambience. Location: an empty courtyard cafe terrace, in bright diffuse daylight. Several red chairs are on the right and a large blue parasol on the left. Glass doors reflect only trees, chairs, sky and architecture. A light breeze gently moves the parasol fabric and nearby leaves. The entire scene is empty: no people, no faces, no human silhouettes, no human reflections, no mannequins, no pictures of people, no passersby. Fixed wide view.",
+  "seconds": 4,
+  "conditions": [],
+  "target": {
+    "short_edge": 768,
+    "aspect_ratio": "16:9",
+    "duration_seconds": 4
+  },
+  "num_outputs_per_prompt": 1,
+  "num_inference_steps": 50,
+  "flow_shift": 12.0,
+  "audio_flow_shift": 3.0,
+  "seed": 250184
+}

@@ -1,0 +1,6862 @@
+[
+  {
+    "rank": 0,
+    "step": 0,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.18534967303276062
+  },
+  {
+    "rank": 0,
+    "step": 0,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.14800655841827393
+  },
+  {
+    "rank": 0,
+    "step": 0,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.17963548004627228
+  },
+  {
+    "rank": 0,
+    "step": 0,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.13301411271095276
+  },
+  {
+    "rank": 0,
+    "step": 0,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14818963408470154
+  },
+  {
+    "rank": 0,
+    "step": 1,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.187954381108284
+  },
+  {
+    "rank": 0,
+    "step": 1,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.15834417939186096
+  },
+  {
+    "rank": 0,
+    "step": 1,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.18431372940540314
+  },
+  {
+    "rank": 0,
+    "step": 1,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.13574887812137604
+  },
+  {
+    "rank": 0,
+    "step": 1,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16644984483718872
+  },
+  {
+    "rank": 0,
+    "step": 2,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.18582084774971008
+  },
+  {
+    "rank": 0,
+    "step": 2,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.15546004474163055
+  },
+  {
+    "rank": 0,
+    "step": 2,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1808767318725586
+  },
+  {
+    "rank": 0,
+    "step": 2,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.14197123050689697
+  },
+  {
+    "rank": 0,
+    "step": 2,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.17126594483852386
+  },
+  {
+    "rank": 0,
+    "step": 3,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.18221372365951538
+  },
+  {
+    "rank": 0,
+    "step": 3,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1483507752418518
+  },
+  {
+    "rank": 0,
+    "step": 3,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1732281893491745
+  },
+  {
+    "rank": 0,
+    "step": 3,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.14144925773143768
+  },
+  {
+    "rank": 0,
+    "step": 3,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1607937216758728
+  },
+  {
+    "rank": 0,
+    "step": 4,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1795717179775238
+  },
+  {
+    "rank": 0,
+    "step": 4,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.14093779027462006
+  },
+  {
+    "rank": 0,
+    "step": 4,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1640419065952301
+  },
+  {
+    "rank": 0,
+    "step": 4,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1400081068277359
+  },
+  {
+    "rank": 0,
+    "step": 4,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15513122081756592
+  },
+  {
+    "rank": 0,
+    "step": 5,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.17818599939346313
+  },
+  {
+    "rank": 0,
+    "step": 5,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1365586817264557
+  },
+  {
+    "rank": 0,
+    "step": 5,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.16040316224098206
+  },
+  {
+    "rank": 0,
+    "step": 5,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.141763836145401
+  },
+  {
+    "rank": 0,
+    "step": 5,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14915312826633453
+  },
+  {
+    "rank": 0,
+    "step": 6,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1750926375389099
+  },
+  {
+    "rank": 0,
+    "step": 6,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.13302917778491974
+  },
+  {
+    "rank": 0,
+    "step": 6,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.15474942326545715
+  },
+  {
+    "rank": 0,
+    "step": 6,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.13936573266983032
+  },
+  {
+    "rank": 0,
+    "step": 6,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13999128341674805
+  },
+  {
+    "rank": 0,
+    "step": 7,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1717594712972641
+  },
+  {
+    "rank": 0,
+    "step": 7,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.12970373034477234
+  },
+  {
+    "rank": 0,
+    "step": 7,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.14903368055820465
+  },
+  {
+    "rank": 0,
+    "step": 7,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1361067295074463
+  },
+  {
+    "rank": 0,
+    "step": 7,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13326725363731384
+  },
+  {
+    "rank": 0,
+    "step": 8,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16404753923416138
+  },
+  {
+    "rank": 0,
+    "step": 8,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1234007477760315
+  },
+  {
+    "rank": 0,
+    "step": 8,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.13777510821819305
+  },
+  {
+    "rank": 0,
+    "step": 8,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.12931352853775024
+  },
+  {
+    "rank": 0,
+    "step": 8,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12924587726593018
+  },
+  {
+    "rank": 0,
+    "step": 9,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15745463967323303
+  },
+  {
+    "rank": 0,
+    "step": 9,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11697863787412643
+  },
+  {
+    "rank": 0,
+    "step": 9,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1263224184513092
+  },
+  {
+    "rank": 0,
+    "step": 9,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.12263315916061401
+  },
+  {
+    "rank": 0,
+    "step": 9,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12570829689502716
+  },
+  {
+    "rank": 0,
+    "step": 10,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15149228274822235
+  },
+  {
+    "rank": 0,
+    "step": 10,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11030425876379013
+  },
+  {
+    "rank": 0,
+    "step": 10,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11515321582555771
+  },
+  {
+    "rank": 0,
+    "step": 10,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.11741583049297333
+  },
+  {
+    "rank": 0,
+    "step": 10,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.123781718313694
+  },
+  {
+    "rank": 0,
+    "step": 11,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14889229834079742
+  },
+  {
+    "rank": 0,
+    "step": 11,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10565848648548126
+  },
+  {
+    "rank": 0,
+    "step": 11,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10852684080600739
+  },
+  {
+    "rank": 0,
+    "step": 11,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.11439412087202072
+  },
+  {
+    "rank": 0,
+    "step": 11,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12319828569889069
+  },
+  {
+    "rank": 0,
+    "step": 12,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14809219539165497
+  },
+  {
+    "rank": 0,
+    "step": 12,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10307107120752335
+  },
+  {
+    "rank": 0,
+    "step": 12,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10537972301244736
+  },
+  {
+    "rank": 0,
+    "step": 12,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.11256761103868484
+  },
+  {
+    "rank": 0,
+    "step": 12,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12227176874876022
+  },
+  {
+    "rank": 0,
+    "step": 13,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14819499850273132
+  },
+  {
+    "rank": 0,
+    "step": 13,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10160414129495621
+  },
+  {
+    "rank": 0,
+    "step": 13,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10364368557929993
+  },
+  {
+    "rank": 0,
+    "step": 13,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.11135440319776535
+  },
+  {
+    "rank": 0,
+    "step": 13,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12150683999061584
+  },
+  {
+    "rank": 0,
+    "step": 14,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14795520901679993
+  },
+  {
+    "rank": 0,
+    "step": 14,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10051413625478745
+  },
+  {
+    "rank": 0,
+    "step": 14,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10213388502597809
+  },
+  {
+    "rank": 0,
+    "step": 14,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.11028110235929489
+  },
+  {
+    "rank": 0,
+    "step": 14,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12145036458969116
+  },
+  {
+    "rank": 0,
+    "step": 15,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14733396470546722
+  },
+  {
+    "rank": 0,
+    "step": 15,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09943568706512451
+  },
+  {
+    "rank": 0,
+    "step": 15,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10097309201955795
+  },
+  {
+    "rank": 0,
+    "step": 15,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1090497374534607
+  },
+  {
+    "rank": 0,
+    "step": 15,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12103374302387238
+  },
+  {
+    "rank": 0,
+    "step": 16,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14662766456604004
+  },
+  {
+    "rank": 0,
+    "step": 16,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09849964827299118
+  },
+  {
+    "rank": 0,
+    "step": 16,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09978896379470825
+  },
+  {
+    "rank": 0,
+    "step": 16,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10813600569963455
+  },
+  {
+    "rank": 0,
+    "step": 16,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12088572233915329
+  },
+  {
+    "rank": 0,
+    "step": 17,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14560498297214508
+  },
+  {
+    "rank": 0,
+    "step": 17,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09746680408716202
+  },
+  {
+    "rank": 0,
+    "step": 17,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09839127957820892
+  },
+  {
+    "rank": 0,
+    "step": 17,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10733034461736679
+  },
+  {
+    "rank": 0,
+    "step": 17,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12087439745664597
+  },
+  {
+    "rank": 0,
+    "step": 18,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14446322619915009
+  },
+  {
+    "rank": 0,
+    "step": 18,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09648288786411285
+  },
+  {
+    "rank": 0,
+    "step": 18,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09711816161870956
+  },
+  {
+    "rank": 0,
+    "step": 18,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1065475344657898
+  },
+  {
+    "rank": 0,
+    "step": 18,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12067995965480804
+  },
+  {
+    "rank": 0,
+    "step": 19,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1434243768453598
+  },
+  {
+    "rank": 0,
+    "step": 19,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09544946253299713
+  },
+  {
+    "rank": 0,
+    "step": 19,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09567968547344208
+  },
+  {
+    "rank": 0,
+    "step": 19,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10528304427862167
+  },
+  {
+    "rank": 0,
+    "step": 19,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12038052827119827
+  },
+  {
+    "rank": 0,
+    "step": 20,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14231950044631958
+  },
+  {
+    "rank": 0,
+    "step": 20,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09460362046957016
+  },
+  {
+    "rank": 0,
+    "step": 20,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09445101767778397
+  },
+  {
+    "rank": 0,
+    "step": 20,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1044735386967659
+  },
+  {
+    "rank": 0,
+    "step": 20,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12009913474321365
+  },
+  {
+    "rank": 0,
+    "step": 21,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14131946861743927
+  },
+  {
+    "rank": 0,
+    "step": 21,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09383368492126465
+  },
+  {
+    "rank": 0,
+    "step": 21,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0934988409280777
+  },
+  {
+    "rank": 0,
+    "step": 21,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10382971912622452
+  },
+  {
+    "rank": 0,
+    "step": 21,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11992636322975159
+  },
+  {
+    "rank": 0,
+    "step": 22,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1404581367969513
+  },
+  {
+    "rank": 0,
+    "step": 22,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.093050517141819
+  },
+  {
+    "rank": 0,
+    "step": 22,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09255324304103851
+  },
+  {
+    "rank": 0,
+    "step": 22,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10361826419830322
+  },
+  {
+    "rank": 0,
+    "step": 22,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11932332813739777
+  },
+  {
+    "rank": 0,
+    "step": 23,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13942573964595795
+  },
+  {
+    "rank": 0,
+    "step": 23,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09222584217786789
+  },
+  {
+    "rank": 0,
+    "step": 23,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09152516722679138
+  },
+  {
+    "rank": 0,
+    "step": 23,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10296451300382614
+  },
+  {
+    "rank": 0,
+    "step": 23,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11844410747289658
+  },
+  {
+    "rank": 0,
+    "step": 24,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13868066668510437
+  },
+  {
+    "rank": 0,
+    "step": 24,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09140979498624802
+  },
+  {
+    "rank": 0,
+    "step": 24,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09066271781921387
+  },
+  {
+    "rank": 0,
+    "step": 24,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10221640020608902
+  },
+  {
+    "rank": 0,
+    "step": 24,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11765442788600922
+  },
+  {
+    "rank": 0,
+    "step": 25,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13802538812160492
+  },
+  {
+    "rank": 0,
+    "step": 25,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0905543640255928
+  },
+  {
+    "rank": 0,
+    "step": 25,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0897267535328865
+  },
+  {
+    "rank": 0,
+    "step": 25,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10097402334213257
+  },
+  {
+    "rank": 0,
+    "step": 25,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11647085845470428
+  },
+  {
+    "rank": 0,
+    "step": 26,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13766838610172272
+  },
+  {
+    "rank": 0,
+    "step": 26,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08980622887611389
+  },
+  {
+    "rank": 0,
+    "step": 26,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0885932520031929
+  },
+  {
+    "rank": 0,
+    "step": 26,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09963483363389969
+  },
+  {
+    "rank": 0,
+    "step": 26,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11523399502038956
+  },
+  {
+    "rank": 0,
+    "step": 27,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13744060695171356
+  },
+  {
+    "rank": 0,
+    "step": 27,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08911658078432083
+  },
+  {
+    "rank": 0,
+    "step": 27,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.087416872382164
+  },
+  {
+    "rank": 0,
+    "step": 27,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09815970063209534
+  },
+  {
+    "rank": 0,
+    "step": 27,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11431225389242172
+  },
+  {
+    "rank": 0,
+    "step": 28,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13730432093143463
+  },
+  {
+    "rank": 0,
+    "step": 28,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08817622810602188
+  },
+  {
+    "rank": 0,
+    "step": 28,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08614438027143478
+  },
+  {
+    "rank": 0,
+    "step": 28,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0969502255320549
+  },
+  {
+    "rank": 0,
+    "step": 28,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11351139843463898
+  },
+  {
+    "rank": 0,
+    "step": 29,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1370457112789154
+  },
+  {
+    "rank": 0,
+    "step": 29,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0875224620103836
+  },
+  {
+    "rank": 0,
+    "step": 29,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08497124910354614
+  },
+  {
+    "rank": 0,
+    "step": 29,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09575304388999939
+  },
+  {
+    "rank": 0,
+    "step": 29,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11297253519296646
+  },
+  {
+    "rank": 0,
+    "step": 30,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13653510808944702
+  },
+  {
+    "rank": 0,
+    "step": 30,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0868120864033699
+  },
+  {
+    "rank": 0,
+    "step": 30,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08380004018545151
+  },
+  {
+    "rank": 0,
+    "step": 30,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09462770819664001
+  },
+  {
+    "rank": 0,
+    "step": 30,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11239361763000488
+  },
+  {
+    "rank": 0,
+    "step": 31,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1365535408258438
+  },
+  {
+    "rank": 0,
+    "step": 31,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08614040911197662
+  },
+  {
+    "rank": 0,
+    "step": 31,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08269668370485306
+  },
+  {
+    "rank": 0,
+    "step": 31,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09378907084465027
+  },
+  {
+    "rank": 0,
+    "step": 31,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11197371035814285
+  },
+  {
+    "rank": 0,
+    "step": 32,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13623744249343872
+  },
+  {
+    "rank": 0,
+    "step": 32,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08544564247131348
+  },
+  {
+    "rank": 0,
+    "step": 32,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0816737562417984
+  },
+  {
+    "rank": 0,
+    "step": 32,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09307646006345749
+  },
+  {
+    "rank": 0,
+    "step": 32,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11098530888557434
+  },
+  {
+    "rank": 0,
+    "step": 33,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13584259152412415
+  },
+  {
+    "rank": 0,
+    "step": 33,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08479782193899155
+  },
+  {
+    "rank": 0,
+    "step": 33,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08069407939910889
+  },
+  {
+    "rank": 0,
+    "step": 33,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09256661683320999
+  },
+  {
+    "rank": 0,
+    "step": 33,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10975461453199387
+  },
+  {
+    "rank": 0,
+    "step": 34,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13538344204425812
+  },
+  {
+    "rank": 0,
+    "step": 34,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0840989425778389
+  },
+  {
+    "rank": 0,
+    "step": 34,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07971202582120895
+  },
+  {
+    "rank": 0,
+    "step": 34,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09221260249614716
+  },
+  {
+    "rank": 0,
+    "step": 34,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10843311995267868
+  },
+  {
+    "rank": 0,
+    "step": 35,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13460825383663177
+  },
+  {
+    "rank": 0,
+    "step": 35,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08327621966600418
+  },
+  {
+    "rank": 0,
+    "step": 35,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0786699578166008
+  },
+  {
+    "rank": 0,
+    "step": 35,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09208998829126358
+  },
+  {
+    "rank": 0,
+    "step": 35,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10722117125988007
+  },
+  {
+    "rank": 0,
+    "step": 36,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1339491307735443
+  },
+  {
+    "rank": 0,
+    "step": 36,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08250056952238083
+  },
+  {
+    "rank": 0,
+    "step": 36,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07750558853149414
+  },
+  {
+    "rank": 0,
+    "step": 36,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0916818380355835
+  },
+  {
+    "rank": 0,
+    "step": 36,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10599128156900406
+  },
+  {
+    "rank": 0,
+    "step": 37,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1330193728208542
+  },
+  {
+    "rank": 0,
+    "step": 37,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08169031888246536
+  },
+  {
+    "rank": 0,
+    "step": 37,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0764731615781784
+  },
+  {
+    "rank": 0,
+    "step": 37,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09106964617967606
+  },
+  {
+    "rank": 0,
+    "step": 37,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10480550676584244
+  },
+  {
+    "rank": 0,
+    "step": 38,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13271725177764893
+  },
+  {
+    "rank": 0,
+    "step": 38,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08083700388669968
+  },
+  {
+    "rank": 0,
+    "step": 38,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07527370005846024
+  },
+  {
+    "rank": 0,
+    "step": 38,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09054188430309296
+  },
+  {
+    "rank": 0,
+    "step": 38,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10358830541372299
+  },
+  {
+    "rank": 0,
+    "step": 39,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1317935585975647
+  },
+  {
+    "rank": 0,
+    "step": 39,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07998832315206528
+  },
+  {
+    "rank": 0,
+    "step": 39,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0739835724234581
+  },
+  {
+    "rank": 0,
+    "step": 39,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09000135958194733
+  },
+  {
+    "rank": 0,
+    "step": 39,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1021992415189743
+  },
+  {
+    "rank": 0,
+    "step": 40,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13100045919418335
+  },
+  {
+    "rank": 0,
+    "step": 40,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0790058821439743
+  },
+  {
+    "rank": 0,
+    "step": 40,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07261603325605392
+  },
+  {
+    "rank": 0,
+    "step": 40,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08926787972450256
+  },
+  {
+    "rank": 0,
+    "step": 40,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10062497854232788
+  },
+  {
+    "rank": 0,
+    "step": 41,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13015572726726532
+  },
+  {
+    "rank": 0,
+    "step": 41,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07819969207048416
+  },
+  {
+    "rank": 0,
+    "step": 41,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07131768018007278
+  },
+  {
+    "rank": 0,
+    "step": 41,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08856650441884995
+  },
+  {
+    "rank": 0,
+    "step": 41,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.0988813266158104
+  },
+  {
+    "rank": 0,
+    "step": 42,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12923701107501984
+  },
+  {
+    "rank": 0,
+    "step": 42,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07733311504125595
+  },
+  {
+    "rank": 0,
+    "step": 42,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07007691264152527
+  },
+  {
+    "rank": 0,
+    "step": 42,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08767729997634888
+  },
+  {
+    "rank": 0,
+    "step": 42,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.09686196595430374
+  },
+  {
+    "rank": 0,
+    "step": 43,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12829682230949402
+  },
+  {
+    "rank": 0,
+    "step": 43,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07657132297754288
+  },
+  {
+    "rank": 0,
+    "step": 43,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.06890776753425598
+  },
+  {
+    "rank": 0,
+    "step": 43,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08654914796352386
+  },
+  {
+    "rank": 0,
+    "step": 43,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.0943504050374031
+  },
+  {
+    "rank": 0,
+    "step": 44,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12722359597682953
+  },
+  {
+    "rank": 0,
+    "step": 44,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0758843645453453
+  },
+  {
+    "rank": 0,
+    "step": 44,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.06761615723371506
+  },
+  {
+    "rank": 0,
+    "step": 44,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08552825450897217
+  },
+  {
+    "rank": 0,
+    "step": 44,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.09168016910552979
+  },
+  {
+    "rank": 0,
+    "step": 45,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1261417269706726
+  },
+  {
+    "rank": 0,
+    "step": 45,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07536052912473679
+  },
+  {
+    "rank": 0,
+    "step": 45,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.06623348593711853
+  },
+  {
+    "rank": 0,
+    "step": 45,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0843859389424324
+  },
+  {
+    "rank": 0,
+    "step": 45,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.08867264539003372
+  },
+  {
+    "rank": 0,
+    "step": 46,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12573643028736115
+  },
+  {
+    "rank": 0,
+    "step": 46,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07521237432956696
+  },
+  {
+    "rank": 0,
+    "step": 46,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.065138079226017
+  },
+  {
+    "rank": 0,
+    "step": 46,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08308634161949158
+  },
+  {
+    "rank": 0,
+    "step": 46,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.08497200906276703
+  },
+  {
+    "rank": 0,
+    "step": 47,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1269654482603073
+  },
+  {
+    "rank": 0,
+    "step": 47,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07571939378976822
+  },
+  {
+    "rank": 0,
+    "step": 47,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.06415548920631409
+  },
+  {
+    "rank": 0,
+    "step": 47,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08133266866207123
+  },
+  {
+    "rank": 0,
+    "step": 47,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.08026929199695587
+  },
+  {
+    "rank": 0,
+    "step": 48,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1329578161239624
+  },
+  {
+    "rank": 0,
+    "step": 48,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07769027352333069
+  },
+  {
+    "rank": 0,
+    "step": 48,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.06450413912534714
+  },
+  {
+    "rank": 0,
+    "step": 48,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07946470379829407
+  },
+  {
+    "rank": 0,
+    "step": 48,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.07395435869693756
+  },
+  {
+    "rank": 1,
+    "step": 0,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15890441834926605
+  },
+  {
+    "rank": 1,
+    "step": 0,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.16874442994594574
+  },
+  {
+    "rank": 1,
+    "step": 0,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.17860117554664612
+  },
+  {
+    "rank": 1,
+    "step": 0,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.16804377734661102
+  },
+  {
+    "rank": 1,
+    "step": 0,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16273492574691772
+  },
+  {
+    "rank": 1,
+    "step": 1,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16449230909347534
+  },
+  {
+    "rank": 1,
+    "step": 1,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.17503243684768677
+  },
+  {
+    "rank": 1,
+    "step": 1,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.18439924716949463
+  },
+  {
+    "rank": 1,
+    "step": 1,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.17691193521022797
+  },
+  {
+    "rank": 1,
+    "step": 1,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.18085342645645142
+  },
+  {
+    "rank": 1,
+    "step": 2,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16317176818847656
+  },
+  {
+    "rank": 1,
+    "step": 2,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.16911481320858002
+  },
+  {
+    "rank": 1,
+    "step": 2,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.17883050441741943
+  },
+  {
+    "rank": 1,
+    "step": 2,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.17592868208885193
+  },
+  {
+    "rank": 1,
+    "step": 2,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1842138171195984
+  },
+  {
+    "rank": 1,
+    "step": 3,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15663008391857147
+  },
+  {
+    "rank": 1,
+    "step": 3,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.16238392889499664
+  },
+  {
+    "rank": 1,
+    "step": 3,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.16897304356098175
+  },
+  {
+    "rank": 1,
+    "step": 3,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.16833451390266418
+  },
+  {
+    "rank": 1,
+    "step": 3,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1681574136018753
+  },
+  {
+    "rank": 1,
+    "step": 4,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15466880798339844
+  },
+  {
+    "rank": 1,
+    "step": 4,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.15490205585956573
+  },
+  {
+    "rank": 1,
+    "step": 4,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.16405510902404785
+  },
+  {
+    "rank": 1,
+    "step": 4,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.15898878872394562
+  },
+  {
+    "rank": 1,
+    "step": 4,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15830211341381073
+  },
+  {
+    "rank": 1,
+    "step": 5,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15567803382873535
+  },
+  {
+    "rank": 1,
+    "step": 5,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.15028025209903717
+  },
+  {
+    "rank": 1,
+    "step": 5,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.16304507851600647
+  },
+  {
+    "rank": 1,
+    "step": 5,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1569630652666092
+  },
+  {
+    "rank": 1,
+    "step": 5,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15258178114891052
+  },
+  {
+    "rank": 1,
+    "step": 6,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15639270842075348
+  },
+  {
+    "rank": 1,
+    "step": 6,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.14478224515914917
+  },
+  {
+    "rank": 1,
+    "step": 6,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.15942661464214325
+  },
+  {
+    "rank": 1,
+    "step": 6,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.15111416578292847
+  },
+  {
+    "rank": 1,
+    "step": 6,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14005066454410553
+  },
+  {
+    "rank": 1,
+    "step": 7,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1569536030292511
+  },
+  {
+    "rank": 1,
+    "step": 7,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1392355114221573
+  },
+  {
+    "rank": 1,
+    "step": 7,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.15499737858772278
+  },
+  {
+    "rank": 1,
+    "step": 7,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1447616070508957
+  },
+  {
+    "rank": 1,
+    "step": 7,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13112150132656097
+  },
+  {
+    "rank": 1,
+    "step": 8,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1548614352941513
+  },
+  {
+    "rank": 1,
+    "step": 8,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1299152374267578
+  },
+  {
+    "rank": 1,
+    "step": 8,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.14410938322544098
+  },
+  {
+    "rank": 1,
+    "step": 8,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1314881145954132
+  },
+  {
+    "rank": 1,
+    "step": 8,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12829822301864624
+  },
+  {
+    "rank": 1,
+    "step": 9,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15258511900901794
+  },
+  {
+    "rank": 1,
+    "step": 9,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.12154068797826767
+  },
+  {
+    "rank": 1,
+    "step": 9,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1327832192182541
+  },
+  {
+    "rank": 1,
+    "step": 9,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1189691498875618
+  },
+  {
+    "rank": 1,
+    "step": 9,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12714099884033203
+  },
+  {
+    "rank": 1,
+    "step": 10,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1501397341489792
+  },
+  {
+    "rank": 1,
+    "step": 10,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11350985616445541
+  },
+  {
+    "rank": 1,
+    "step": 10,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.12276116758584976
+  },
+  {
+    "rank": 1,
+    "step": 10,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10997411608695984
+  },
+  {
+    "rank": 1,
+    "step": 10,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12553156912326813
+  },
+  {
+    "rank": 1,
+    "step": 11,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14889325201511383
+  },
+  {
+    "rank": 1,
+    "step": 11,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10837884992361069
+  },
+  {
+    "rank": 1,
+    "step": 11,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11736468970775604
+  },
+  {
+    "rank": 1,
+    "step": 11,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10600808262825012
+  },
+  {
+    "rank": 1,
+    "step": 11,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12527841329574585
+  },
+  {
+    "rank": 1,
+    "step": 12,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14902518689632416
+  },
+  {
+    "rank": 1,
+    "step": 12,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10578696429729462
+  },
+  {
+    "rank": 1,
+    "step": 12,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11494024097919464
+  },
+  {
+    "rank": 1,
+    "step": 12,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10486026108264923
+  },
+  {
+    "rank": 1,
+    "step": 12,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12471267580986023
+  },
+  {
+    "rank": 1,
+    "step": 13,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1501166671514511
+  },
+  {
+    "rank": 1,
+    "step": 13,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10434375703334808
+  },
+  {
+    "rank": 1,
+    "step": 13,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11361479014158249
+  },
+  {
+    "rank": 1,
+    "step": 13,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10422565788030624
+  },
+  {
+    "rank": 1,
+    "step": 13,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12403611093759537
+  },
+  {
+    "rank": 1,
+    "step": 14,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1512330025434494
+  },
+  {
+    "rank": 1,
+    "step": 14,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10326944291591644
+  },
+  {
+    "rank": 1,
+    "step": 14,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11277718096971512
+  },
+  {
+    "rank": 1,
+    "step": 14,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10339248925447464
+  },
+  {
+    "rank": 1,
+    "step": 14,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12386200577020645
+  },
+  {
+    "rank": 1,
+    "step": 15,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1522330641746521
+  },
+  {
+    "rank": 1,
+    "step": 15,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10224562883377075
+  },
+  {
+    "rank": 1,
+    "step": 15,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11222004890441895
+  },
+  {
+    "rank": 1,
+    "step": 15,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10237351804971695
+  },
+  {
+    "rank": 1,
+    "step": 15,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12356966733932495
+  },
+  {
+    "rank": 1,
+    "step": 16,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15348152816295624
+  },
+  {
+    "rank": 1,
+    "step": 16,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10121948271989822
+  },
+  {
+    "rank": 1,
+    "step": 16,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11171689629554749
+  },
+  {
+    "rank": 1,
+    "step": 16,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10155217349529266
+  },
+  {
+    "rank": 1,
+    "step": 16,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1235279068350792
+  },
+  {
+    "rank": 1,
+    "step": 17,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1542474329471588
+  },
+  {
+    "rank": 1,
+    "step": 17,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1001586839556694
+  },
+  {
+    "rank": 1,
+    "step": 17,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11091440171003342
+  },
+  {
+    "rank": 1,
+    "step": 17,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1007445827126503
+  },
+  {
+    "rank": 1,
+    "step": 17,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12341893464326859
+  },
+  {
+    "rank": 1,
+    "step": 18,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1546209305524826
+  },
+  {
+    "rank": 1,
+    "step": 18,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09904219955205917
+  },
+  {
+    "rank": 1,
+    "step": 18,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10999143868684769
+  },
+  {
+    "rank": 1,
+    "step": 18,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10016356408596039
+  },
+  {
+    "rank": 1,
+    "step": 18,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1233467385172844
+  },
+  {
+    "rank": 1,
+    "step": 19,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15523724257946014
+  },
+  {
+    "rank": 1,
+    "step": 19,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09766269475221634
+  },
+  {
+    "rank": 1,
+    "step": 19,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10875242948532104
+  },
+  {
+    "rank": 1,
+    "step": 19,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09940601140260696
+  },
+  {
+    "rank": 1,
+    "step": 19,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12297721952199936
+  },
+  {
+    "rank": 1,
+    "step": 20,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1556638926267624
+  },
+  {
+    "rank": 1,
+    "step": 20,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09649233520030975
+  },
+  {
+    "rank": 1,
+    "step": 20,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10762674361467361
+  },
+  {
+    "rank": 1,
+    "step": 20,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09869424998760223
+  },
+  {
+    "rank": 1,
+    "step": 20,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12260576337575912
+  },
+  {
+    "rank": 1,
+    "step": 21,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15619876980781555
+  },
+  {
+    "rank": 1,
+    "step": 21,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09526224434375763
+  },
+  {
+    "rank": 1,
+    "step": 21,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10652656853199005
+  },
+  {
+    "rank": 1,
+    "step": 21,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09805648773908615
+  },
+  {
+    "rank": 1,
+    "step": 21,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1221357136964798
+  },
+  {
+    "rank": 1,
+    "step": 22,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15676631033420563
+  },
+  {
+    "rank": 1,
+    "step": 22,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09411132335662842
+  },
+  {
+    "rank": 1,
+    "step": 22,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10549578815698624
+  },
+  {
+    "rank": 1,
+    "step": 22,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09741193801164627
+  },
+  {
+    "rank": 1,
+    "step": 22,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12129801511764526
+  },
+  {
+    "rank": 1,
+    "step": 23,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15710288286209106
+  },
+  {
+    "rank": 1,
+    "step": 23,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09306294471025467
+  },
+  {
+    "rank": 1,
+    "step": 23,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10456342995166779
+  },
+  {
+    "rank": 1,
+    "step": 23,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09676799178123474
+  },
+  {
+    "rank": 1,
+    "step": 23,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1203792616724968
+  },
+  {
+    "rank": 1,
+    "step": 24,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15772108733654022
+  },
+  {
+    "rank": 1,
+    "step": 24,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09204420447349548
+  },
+  {
+    "rank": 1,
+    "step": 24,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1036410853266716
+  },
+  {
+    "rank": 1,
+    "step": 24,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09622799605131149
+  },
+  {
+    "rank": 1,
+    "step": 24,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11949274688959122
+  },
+  {
+    "rank": 1,
+    "step": 25,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.157976895570755
+  },
+  {
+    "rank": 1,
+    "step": 25,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09134943038225174
+  },
+  {
+    "rank": 1,
+    "step": 25,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10267797857522964
+  },
+  {
+    "rank": 1,
+    "step": 25,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09532049298286438
+  },
+  {
+    "rank": 1,
+    "step": 25,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11839808523654938
+  },
+  {
+    "rank": 1,
+    "step": 26,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1587832272052765
+  },
+  {
+    "rank": 1,
+    "step": 26,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0907445028424263
+  },
+  {
+    "rank": 1,
+    "step": 26,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10186465829610825
+  },
+  {
+    "rank": 1,
+    "step": 26,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09404346346855164
+  },
+  {
+    "rank": 1,
+    "step": 26,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11698026210069656
+  },
+  {
+    "rank": 1,
+    "step": 27,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15959249436855316
+  },
+  {
+    "rank": 1,
+    "step": 27,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09032216668128967
+  },
+  {
+    "rank": 1,
+    "step": 27,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10086317360401154
+  },
+  {
+    "rank": 1,
+    "step": 27,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09288085252046585
+  },
+  {
+    "rank": 1,
+    "step": 27,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11575217545032501
+  },
+  {
+    "rank": 1,
+    "step": 28,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16038960218429565
+  },
+  {
+    "rank": 1,
+    "step": 28,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08977801352739334
+  },
+  {
+    "rank": 1,
+    "step": 28,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09987086802721024
+  },
+  {
+    "rank": 1,
+    "step": 28,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09162553399801254
+  },
+  {
+    "rank": 1,
+    "step": 28,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11453180760145187
+  },
+  {
+    "rank": 1,
+    "step": 29,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16109246015548706
+  },
+  {
+    "rank": 1,
+    "step": 29,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08932643383741379
+  },
+  {
+    "rank": 1,
+    "step": 29,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09879377484321594
+  },
+  {
+    "rank": 1,
+    "step": 29,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09046916663646698
+  },
+  {
+    "rank": 1,
+    "step": 29,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11348116397857666
+  },
+  {
+    "rank": 1,
+    "step": 30,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1616470366716385
+  },
+  {
+    "rank": 1,
+    "step": 30,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0886058434844017
+  },
+  {
+    "rank": 1,
+    "step": 30,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09764029830694199
+  },
+  {
+    "rank": 1,
+    "step": 30,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08943959325551987
+  },
+  {
+    "rank": 1,
+    "step": 30,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11249851435422897
+  },
+  {
+    "rank": 1,
+    "step": 31,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1621510088443756
+  },
+  {
+    "rank": 1,
+    "step": 31,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08778854459524155
+  },
+  {
+    "rank": 1,
+    "step": 31,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09676586836576462
+  },
+  {
+    "rank": 1,
+    "step": 31,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08839289098978043
+  },
+  {
+    "rank": 1,
+    "step": 31,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11166512966156006
+  },
+  {
+    "rank": 1,
+    "step": 32,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1627032607793808
+  },
+  {
+    "rank": 1,
+    "step": 32,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08690526336431503
+  },
+  {
+    "rank": 1,
+    "step": 32,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09572749584913254
+  },
+  {
+    "rank": 1,
+    "step": 32,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0874720960855484
+  },
+  {
+    "rank": 1,
+    "step": 32,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11048755049705505
+  },
+  {
+    "rank": 1,
+    "step": 33,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1629246026277542
+  },
+  {
+    "rank": 1,
+    "step": 33,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0859764814376831
+  },
+  {
+    "rank": 1,
+    "step": 33,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09475383907556534
+  },
+  {
+    "rank": 1,
+    "step": 33,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08676731586456299
+  },
+  {
+    "rank": 1,
+    "step": 33,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10937117040157318
+  },
+  {
+    "rank": 1,
+    "step": 34,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16289108991622925
+  },
+  {
+    "rank": 1,
+    "step": 34,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0851384848356247
+  },
+  {
+    "rank": 1,
+    "step": 34,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09335611760616302
+  },
+  {
+    "rank": 1,
+    "step": 34,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08609649538993835
+  },
+  {
+    "rank": 1,
+    "step": 34,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10815741121768951
+  },
+  {
+    "rank": 1,
+    "step": 35,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16310980916023254
+  },
+  {
+    "rank": 1,
+    "step": 35,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08424145728349686
+  },
+  {
+    "rank": 1,
+    "step": 35,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09210789948701859
+  },
+  {
+    "rank": 1,
+    "step": 35,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08531495183706284
+  },
+  {
+    "rank": 1,
+    "step": 35,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10698339343070984
+  },
+  {
+    "rank": 1,
+    "step": 36,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16277125477790833
+  },
+  {
+    "rank": 1,
+    "step": 36,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08332875370979309
+  },
+  {
+    "rank": 1,
+    "step": 36,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09074614197015762
+  },
+  {
+    "rank": 1,
+    "step": 36,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08465337008237839
+  },
+  {
+    "rank": 1,
+    "step": 36,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1061142161488533
+  },
+  {
+    "rank": 1,
+    "step": 37,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16228699684143066
+  },
+  {
+    "rank": 1,
+    "step": 37,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08235945552587509
+  },
+  {
+    "rank": 1,
+    "step": 37,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0892951712012291
+  },
+  {
+    "rank": 1,
+    "step": 37,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08395705372095108
+  },
+  {
+    "rank": 1,
+    "step": 37,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10550840944051743
+  },
+  {
+    "rank": 1,
+    "step": 38,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1615622639656067
+  },
+  {
+    "rank": 1,
+    "step": 38,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08148930221796036
+  },
+  {
+    "rank": 1,
+    "step": 38,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08790908753871918
+  },
+  {
+    "rank": 1,
+    "step": 38,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08316920697689056
+  },
+  {
+    "rank": 1,
+    "step": 38,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10466361045837402
+  },
+  {
+    "rank": 1,
+    "step": 39,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1604665219783783
+  },
+  {
+    "rank": 1,
+    "step": 39,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08071953058242798
+  },
+  {
+    "rank": 1,
+    "step": 39,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0863351970911026
+  },
+  {
+    "rank": 1,
+    "step": 39,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08206398040056229
+  },
+  {
+    "rank": 1,
+    "step": 39,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10361335426568985
+  },
+  {
+    "rank": 1,
+    "step": 40,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1590576022863388
+  },
+  {
+    "rank": 1,
+    "step": 40,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07987990975379944
+  },
+  {
+    "rank": 1,
+    "step": 40,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08466055244207382
+  },
+  {
+    "rank": 1,
+    "step": 40,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08084660768508911
+  },
+  {
+    "rank": 1,
+    "step": 40,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10211310535669327
+  },
+  {
+    "rank": 1,
+    "step": 41,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1578025221824646
+  },
+  {
+    "rank": 1,
+    "step": 41,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07908780872821808
+  },
+  {
+    "rank": 1,
+    "step": 41,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08306877315044403
+  },
+  {
+    "rank": 1,
+    "step": 41,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0796031653881073
+  },
+  {
+    "rank": 1,
+    "step": 41,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10025878995656967
+  },
+  {
+    "rank": 1,
+    "step": 42,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15648753941059113
+  },
+  {
+    "rank": 1,
+    "step": 42,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07845672965049744
+  },
+  {
+    "rank": 1,
+    "step": 42,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08154039829969406
+  },
+  {
+    "rank": 1,
+    "step": 42,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07819487899541855
+  },
+  {
+    "rank": 1,
+    "step": 42,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.09826897084712982
+  },
+  {
+    "rank": 1,
+    "step": 43,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15488693118095398
+  },
+  {
+    "rank": 1,
+    "step": 43,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07806190848350525
+  },
+  {
+    "rank": 1,
+    "step": 43,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08041354268789291
+  },
+  {
+    "rank": 1,
+    "step": 43,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07674097269773483
+  },
+  {
+    "rank": 1,
+    "step": 43,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.09616653621196747
+  },
+  {
+    "rank": 1,
+    "step": 44,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15344707667827606
+  },
+  {
+    "rank": 1,
+    "step": 44,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07758365571498871
+  },
+  {
+    "rank": 1,
+    "step": 44,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07933048903942108
+  },
+  {
+    "rank": 1,
+    "step": 44,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07514237612485886
+  },
+  {
+    "rank": 1,
+    "step": 44,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.09418917447328568
+  },
+  {
+    "rank": 1,
+    "step": 45,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1512262374162674
+  },
+  {
+    "rank": 1,
+    "step": 45,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07720383256673813
+  },
+  {
+    "rank": 1,
+    "step": 45,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07838740944862366
+  },
+  {
+    "rank": 1,
+    "step": 45,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07345302402973175
+  },
+  {
+    "rank": 1,
+    "step": 45,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.09219354391098022
+  },
+  {
+    "rank": 1,
+    "step": 46,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14875003695487976
+  },
+  {
+    "rank": 1,
+    "step": 46,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07723788917064667
+  },
+  {
+    "rank": 1,
+    "step": 46,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0778120830655098
+  },
+  {
+    "rank": 1,
+    "step": 46,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07154521346092224
+  },
+  {
+    "rank": 1,
+    "step": 46,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.08994931727647781
+  },
+  {
+    "rank": 1,
+    "step": 47,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14629027247428894
+  },
+  {
+    "rank": 1,
+    "step": 47,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07835079729557037
+  },
+  {
+    "rank": 1,
+    "step": 47,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07734174281358719
+  },
+  {
+    "rank": 1,
+    "step": 47,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06968805938959122
+  },
+  {
+    "rank": 1,
+    "step": 47,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.08707374334335327
+  },
+  {
+    "rank": 1,
+    "step": 48,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14646205306053162
+  },
+  {
+    "rank": 1,
+    "step": 48,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08257729560136795
+  },
+  {
+    "rank": 1,
+    "step": 48,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07764575630426407
+  },
+  {
+    "rank": 1,
+    "step": 48,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06838411837816238
+  },
+  {
+    "rank": 1,
+    "step": 48,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.08260960876941681
+  },
+  {
+    "rank": 2,
+    "step": 0,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1458922028541565
+  },
+  {
+    "rank": 2,
+    "step": 0,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.18624573945999146
+  },
+  {
+    "rank": 2,
+    "step": 0,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.18579356372356415
+  },
+  {
+    "rank": 2,
+    "step": 0,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.11397447437047958
+  },
+  {
+    "rank": 2,
+    "step": 0,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1906561702489853
+  },
+  {
+    "rank": 2,
+    "step": 1,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1429925411939621
+  },
+  {
+    "rank": 2,
+    "step": 1,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.19913843274116516
+  },
+  {
+    "rank": 2,
+    "step": 1,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1944740265607834
+  },
+  {
+    "rank": 2,
+    "step": 1,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.11786596477031708
+  },
+  {
+    "rank": 2,
+    "step": 1,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.2248167097568512
+  },
+  {
+    "rank": 2,
+    "step": 2,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14209988713264465
+  },
+  {
+    "rank": 2,
+    "step": 2,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1975228190422058
+  },
+  {
+    "rank": 2,
+    "step": 2,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1942649781703949
+  },
+  {
+    "rank": 2,
+    "step": 2,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.12177228927612305
+  },
+  {
+    "rank": 2,
+    "step": 2,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.23056593537330627
+  },
+  {
+    "rank": 2,
+    "step": 3,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13890331983566284
+  },
+  {
+    "rank": 2,
+    "step": 3,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.19125674664974213
+  },
+  {
+    "rank": 2,
+    "step": 3,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.18852292001247406
+  },
+  {
+    "rank": 2,
+    "step": 3,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.11880256980657578
+  },
+  {
+    "rank": 2,
+    "step": 3,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.21076661348342896
+  },
+  {
+    "rank": 2,
+    "step": 4,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13561126589775085
+  },
+  {
+    "rank": 2,
+    "step": 4,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.18564064800739288
+  },
+  {
+    "rank": 2,
+    "step": 4,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1810179352760315
+  },
+  {
+    "rank": 2,
+    "step": 4,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1123725175857544
+  },
+  {
+    "rank": 2,
+    "step": 4,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.19924123585224152
+  },
+  {
+    "rank": 2,
+    "step": 5,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1335742324590683
+  },
+  {
+    "rank": 2,
+    "step": 5,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1828966587781906
+  },
+  {
+    "rank": 2,
+    "step": 5,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.17749878764152527
+  },
+  {
+    "rank": 2,
+    "step": 5,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10846134275197983
+  },
+  {
+    "rank": 2,
+    "step": 5,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.19193781912326813
+  },
+  {
+    "rank": 2,
+    "step": 6,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1316937804222107
+  },
+  {
+    "rank": 2,
+    "step": 6,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.18050457537174225
+  },
+  {
+    "rank": 2,
+    "step": 6,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.17258034646511078
+  },
+  {
+    "rank": 2,
+    "step": 6,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10480032116174698
+  },
+  {
+    "rank": 2,
+    "step": 6,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1748710721731186
+  },
+  {
+    "rank": 2,
+    "step": 7,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12994445860385895
+  },
+  {
+    "rank": 2,
+    "step": 7,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1779850572347641
+  },
+  {
+    "rank": 2,
+    "step": 7,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.16747243702411652
+  },
+  {
+    "rank": 2,
+    "step": 7,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10195159167051315
+  },
+  {
+    "rank": 2,
+    "step": 7,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16627852618694305
+  },
+  {
+    "rank": 2,
+    "step": 8,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12755024433135986
+  },
+  {
+    "rank": 2,
+    "step": 8,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.17035694420337677
+  },
+  {
+    "rank": 2,
+    "step": 8,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.15671473741531372
+  },
+  {
+    "rank": 2,
+    "step": 8,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09718408435583115
+  },
+  {
+    "rank": 2,
+    "step": 8,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16419178247451782
+  },
+  {
+    "rank": 2,
+    "step": 9,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12515860795974731
+  },
+  {
+    "rank": 2,
+    "step": 9,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.16296261548995972
+  },
+  {
+    "rank": 2,
+    "step": 9,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.14554788172245026
+  },
+  {
+    "rank": 2,
+    "step": 9,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0928385853767395
+  },
+  {
+    "rank": 2,
+    "step": 9,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1624680906534195
+  },
+  {
+    "rank": 2,
+    "step": 10,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12263116240501404
+  },
+  {
+    "rank": 2,
+    "step": 10,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.15473248064517975
+  },
+  {
+    "rank": 2,
+    "step": 10,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.13400553166866302
+  },
+  {
+    "rank": 2,
+    "step": 10,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08915795385837555
+  },
+  {
+    "rank": 2,
+    "step": 10,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16155795753002167
+  },
+  {
+    "rank": 2,
+    "step": 11,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12070266902446747
+  },
+  {
+    "rank": 2,
+    "step": 11,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.14790892601013184
+  },
+  {
+    "rank": 2,
+    "step": 11,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.12592367827892303
+  },
+  {
+    "rank": 2,
+    "step": 11,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08650701493024826
+  },
+  {
+    "rank": 2,
+    "step": 11,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16240227222442627
+  },
+  {
+    "rank": 2,
+    "step": 12,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11950056254863739
+  },
+  {
+    "rank": 2,
+    "step": 12,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.14351849257946014
+  },
+  {
+    "rank": 2,
+    "step": 12,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.12170165777206421
+  },
+  {
+    "rank": 2,
+    "step": 12,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08479543775320053
+  },
+  {
+    "rank": 2,
+    "step": 12,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1626298576593399
+  },
+  {
+    "rank": 2,
+    "step": 13,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11863932758569717
+  },
+  {
+    "rank": 2,
+    "step": 13,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.14086923003196716
+  },
+  {
+    "rank": 2,
+    "step": 13,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11931342631578445
+  },
+  {
+    "rank": 2,
+    "step": 13,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08330898731946945
+  },
+  {
+    "rank": 2,
+    "step": 13,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16308386623859406
+  },
+  {
+    "rank": 2,
+    "step": 14,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11796712875366211
+  },
+  {
+    "rank": 2,
+    "step": 14,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.13870079815387726
+  },
+  {
+    "rank": 2,
+    "step": 14,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11765079945325851
+  },
+  {
+    "rank": 2,
+    "step": 14,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08236655592918396
+  },
+  {
+    "rank": 2,
+    "step": 14,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16328635811805725
+  },
+  {
+    "rank": 2,
+    "step": 15,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11719854921102524
+  },
+  {
+    "rank": 2,
+    "step": 15,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.13665515184402466
+  },
+  {
+    "rank": 2,
+    "step": 15,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11666956543922424
+  },
+  {
+    "rank": 2,
+    "step": 15,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08106166869401932
+  },
+  {
+    "rank": 2,
+    "step": 15,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1637364625930786
+  },
+  {
+    "rank": 2,
+    "step": 16,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11638566851615906
+  },
+  {
+    "rank": 2,
+    "step": 16,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1348537802696228
+  },
+  {
+    "rank": 2,
+    "step": 16,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11588651686906815
+  },
+  {
+    "rank": 2,
+    "step": 16,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08025851100683212
+  },
+  {
+    "rank": 2,
+    "step": 16,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16447784006595612
+  },
+  {
+    "rank": 2,
+    "step": 17,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11553218960762024
+  },
+  {
+    "rank": 2,
+    "step": 17,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1329014152288437
+  },
+  {
+    "rank": 2,
+    "step": 17,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11470314115285873
+  },
+  {
+    "rank": 2,
+    "step": 17,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07947713136672974
+  },
+  {
+    "rank": 2,
+    "step": 17,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16541041433811188
+  },
+  {
+    "rank": 2,
+    "step": 18,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11448494344949722
+  },
+  {
+    "rank": 2,
+    "step": 18,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.13110937178134918
+  },
+  {
+    "rank": 2,
+    "step": 18,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11343461275100708
+  },
+  {
+    "rank": 2,
+    "step": 18,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07874590903520584
+  },
+  {
+    "rank": 2,
+    "step": 18,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16606377065181732
+  },
+  {
+    "rank": 2,
+    "step": 19,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11345822364091873
+  },
+  {
+    "rank": 2,
+    "step": 19,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.12912777066230774
+  },
+  {
+    "rank": 2,
+    "step": 19,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11177002638578415
+  },
+  {
+    "rank": 2,
+    "step": 19,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07806181162595749
+  },
+  {
+    "rank": 2,
+    "step": 19,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16602225601673126
+  },
+  {
+    "rank": 2,
+    "step": 20,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1123204454779625
+  },
+  {
+    "rank": 2,
+    "step": 20,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.12779825925827026
+  },
+  {
+    "rank": 2,
+    "step": 20,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11029288917779922
+  },
+  {
+    "rank": 2,
+    "step": 20,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07748964428901672
+  },
+  {
+    "rank": 2,
+    "step": 20,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16598673164844513
+  },
+  {
+    "rank": 2,
+    "step": 21,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11108624935150146
+  },
+  {
+    "rank": 2,
+    "step": 21,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.12665264308452606
+  },
+  {
+    "rank": 2,
+    "step": 21,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1088712140917778
+  },
+  {
+    "rank": 2,
+    "step": 21,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0769793912768364
+  },
+  {
+    "rank": 2,
+    "step": 21,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16591908037662506
+  },
+  {
+    "rank": 2,
+    "step": 22,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11000499874353409
+  },
+  {
+    "rank": 2,
+    "step": 22,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.12556739151477814
+  },
+  {
+    "rank": 2,
+    "step": 22,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1075572595000267
+  },
+  {
+    "rank": 2,
+    "step": 22,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07645552605390549
+  },
+  {
+    "rank": 2,
+    "step": 22,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16539767384529114
+  },
+  {
+    "rank": 2,
+    "step": 23,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.10884030163288116
+  },
+  {
+    "rank": 2,
+    "step": 23,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.12484139204025269
+  },
+  {
+    "rank": 2,
+    "step": 23,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10658811777830124
+  },
+  {
+    "rank": 2,
+    "step": 23,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07609961926937103
+  },
+  {
+    "rank": 2,
+    "step": 23,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1647464781999588
+  },
+  {
+    "rank": 2,
+    "step": 24,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.10778672993183136
+  },
+  {
+    "rank": 2,
+    "step": 24,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1241752952337265
+  },
+  {
+    "rank": 2,
+    "step": 24,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10571140795946121
+  },
+  {
+    "rank": 2,
+    "step": 24,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07572421431541443
+  },
+  {
+    "rank": 2,
+    "step": 24,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1644020825624466
+  },
+  {
+    "rank": 2,
+    "step": 25,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.10674584656953812
+  },
+  {
+    "rank": 2,
+    "step": 25,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.12352639436721802
+  },
+  {
+    "rank": 2,
+    "step": 25,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10499747842550278
+  },
+  {
+    "rank": 2,
+    "step": 25,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0751461312174797
+  },
+  {
+    "rank": 2,
+    "step": 25,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16306889057159424
+  },
+  {
+    "rank": 2,
+    "step": 26,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.10577315837144852
+  },
+  {
+    "rank": 2,
+    "step": 26,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1230025440454483
+  },
+  {
+    "rank": 2,
+    "step": 26,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10426526516675949
+  },
+  {
+    "rank": 2,
+    "step": 26,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07463289797306061
+  },
+  {
+    "rank": 2,
+    "step": 26,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16140565276145935
+  },
+  {
+    "rank": 2,
+    "step": 27,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.10505077242851257
+  },
+  {
+    "rank": 2,
+    "step": 27,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.12254923582077026
+  },
+  {
+    "rank": 2,
+    "step": 27,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10317117720842361
+  },
+  {
+    "rank": 2,
+    "step": 27,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07394441217184067
+  },
+  {
+    "rank": 2,
+    "step": 27,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1598501205444336
+  },
+  {
+    "rank": 2,
+    "step": 28,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.10421431064605713
+  },
+  {
+    "rank": 2,
+    "step": 28,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1218290701508522
+  },
+  {
+    "rank": 2,
+    "step": 28,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10222695022821426
+  },
+  {
+    "rank": 2,
+    "step": 28,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07330824434757233
+  },
+  {
+    "rank": 2,
+    "step": 28,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15866290032863617
+  },
+  {
+    "rank": 2,
+    "step": 29,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1035364642739296
+  },
+  {
+    "rank": 2,
+    "step": 29,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1211889386177063
+  },
+  {
+    "rank": 2,
+    "step": 29,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10122194141149521
+  },
+  {
+    "rank": 2,
+    "step": 29,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07291152328252792
+  },
+  {
+    "rank": 2,
+    "step": 29,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15749014914035797
+  },
+  {
+    "rank": 2,
+    "step": 30,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.10286424309015274
+  },
+  {
+    "rank": 2,
+    "step": 30,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.12055394798517227
+  },
+  {
+    "rank": 2,
+    "step": 30,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10014009475708008
+  },
+  {
+    "rank": 2,
+    "step": 30,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07263227552175522
+  },
+  {
+    "rank": 2,
+    "step": 30,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15645048022270203
+  },
+  {
+    "rank": 2,
+    "step": 31,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.10221400111913681
+  },
+  {
+    "rank": 2,
+    "step": 31,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11979750543832779
+  },
+  {
+    "rank": 2,
+    "step": 31,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09924165904521942
+  },
+  {
+    "rank": 2,
+    "step": 31,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07254054397344589
+  },
+  {
+    "rank": 2,
+    "step": 31,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.155781090259552
+  },
+  {
+    "rank": 2,
+    "step": 32,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1013568639755249
+  },
+  {
+    "rank": 2,
+    "step": 32,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11912352591753006
+  },
+  {
+    "rank": 2,
+    "step": 32,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09830287843942642
+  },
+  {
+    "rank": 2,
+    "step": 32,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07234170287847519
+  },
+  {
+    "rank": 2,
+    "step": 32,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15460558235645294
+  },
+  {
+    "rank": 2,
+    "step": 33,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.10055571049451828
+  },
+  {
+    "rank": 2,
+    "step": 33,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1184651106595993
+  },
+  {
+    "rank": 2,
+    "step": 33,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09775646030902863
+  },
+  {
+    "rank": 2,
+    "step": 33,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07200039178133011
+  },
+  {
+    "rank": 2,
+    "step": 33,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15344835817813873
+  },
+  {
+    "rank": 2,
+    "step": 34,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.09969120472669601
+  },
+  {
+    "rank": 2,
+    "step": 34,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11777212470769882
+  },
+  {
+    "rank": 2,
+    "step": 34,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09698402881622314
+  },
+  {
+    "rank": 2,
+    "step": 34,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07160411775112152
+  },
+  {
+    "rank": 2,
+    "step": 34,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15202119946479797
+  },
+  {
+    "rank": 2,
+    "step": 35,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.09868717193603516
+  },
+  {
+    "rank": 2,
+    "step": 35,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11711613833904266
+  },
+  {
+    "rank": 2,
+    "step": 35,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.096309132874012
+  },
+  {
+    "rank": 2,
+    "step": 35,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0711926817893982
+  },
+  {
+    "rank": 2,
+    "step": 35,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15067091584205627
+  },
+  {
+    "rank": 2,
+    "step": 36,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.09769635647535324
+  },
+  {
+    "rank": 2,
+    "step": 36,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11640907824039459
+  },
+  {
+    "rank": 2,
+    "step": 36,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09542571753263474
+  },
+  {
+    "rank": 2,
+    "step": 36,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.070406973361969
+  },
+  {
+    "rank": 2,
+    "step": 36,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1495315134525299
+  },
+  {
+    "rank": 2,
+    "step": 37,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.09666844457387924
+  },
+  {
+    "rank": 2,
+    "step": 37,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11564314365386963
+  },
+  {
+    "rank": 2,
+    "step": 37,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09452639520168304
+  },
+  {
+    "rank": 2,
+    "step": 37,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0694628581404686
+  },
+  {
+    "rank": 2,
+    "step": 37,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14835773408412933
+  },
+  {
+    "rank": 2,
+    "step": 38,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.09582019597291946
+  },
+  {
+    "rank": 2,
+    "step": 38,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11479818820953369
+  },
+  {
+    "rank": 2,
+    "step": 38,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09358331561088562
+  },
+  {
+    "rank": 2,
+    "step": 38,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06843850761651993
+  },
+  {
+    "rank": 2,
+    "step": 38,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1471775770187378
+  },
+  {
+    "rank": 2,
+    "step": 39,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.09479766339063644
+  },
+  {
+    "rank": 2,
+    "step": 39,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11380057036876678
+  },
+  {
+    "rank": 2,
+    "step": 39,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09240181744098663
+  },
+  {
+    "rank": 2,
+    "step": 39,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0674152821302414
+  },
+  {
+    "rank": 2,
+    "step": 39,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14575356245040894
+  },
+  {
+    "rank": 2,
+    "step": 40,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.09381794184446335
+  },
+  {
+    "rank": 2,
+    "step": 40,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11281751096248627
+  },
+  {
+    "rank": 2,
+    "step": 40,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09108459949493408
+  },
+  {
+    "rank": 2,
+    "step": 40,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06639986485242844
+  },
+  {
+    "rank": 2,
+    "step": 40,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14403268694877625
+  },
+  {
+    "rank": 2,
+    "step": 41,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.09279599785804749
+  },
+  {
+    "rank": 2,
+    "step": 41,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11148268729448318
+  },
+  {
+    "rank": 2,
+    "step": 41,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08981095999479294
+  },
+  {
+    "rank": 2,
+    "step": 41,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06561187654733658
+  },
+  {
+    "rank": 2,
+    "step": 41,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14226551353931427
+  },
+  {
+    "rank": 2,
+    "step": 42,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.09176940470933914
+  },
+  {
+    "rank": 2,
+    "step": 42,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1100316047668457
+  },
+  {
+    "rank": 2,
+    "step": 42,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08846081793308258
+  },
+  {
+    "rank": 2,
+    "step": 42,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06480100750923157
+  },
+  {
+    "rank": 2,
+    "step": 42,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13971802592277527
+  },
+  {
+    "rank": 2,
+    "step": 43,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.09054647386074066
+  },
+  {
+    "rank": 2,
+    "step": 43,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10851907730102539
+  },
+  {
+    "rank": 2,
+    "step": 43,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08718487620353699
+  },
+  {
+    "rank": 2,
+    "step": 43,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06397803127765656
+  },
+  {
+    "rank": 2,
+    "step": 43,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13723795115947723
+  },
+  {
+    "rank": 2,
+    "step": 44,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.08946029096841812
+  },
+  {
+    "rank": 2,
+    "step": 44,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10654595494270325
+  },
+  {
+    "rank": 2,
+    "step": 44,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08595544844865799
+  },
+  {
+    "rank": 2,
+    "step": 44,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06334523856639862
+  },
+  {
+    "rank": 2,
+    "step": 44,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1348545104265213
+  },
+  {
+    "rank": 2,
+    "step": 45,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.08836855739355087
+  },
+  {
+    "rank": 2,
+    "step": 45,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10443343967199326
+  },
+  {
+    "rank": 2,
+    "step": 45,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08502497524023056
+  },
+  {
+    "rank": 2,
+    "step": 45,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06270072609186172
+  },
+  {
+    "rank": 2,
+    "step": 45,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13228076696395874
+  },
+  {
+    "rank": 2,
+    "step": 46,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.08760497719049454
+  },
+  {
+    "rank": 2,
+    "step": 46,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10243318974971771
+  },
+  {
+    "rank": 2,
+    "step": 46,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08441529422998428
+  },
+  {
+    "rank": 2,
+    "step": 46,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06230159103870392
+  },
+  {
+    "rank": 2,
+    "step": 46,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1299663931131363
+  },
+  {
+    "rank": 2,
+    "step": 47,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.0875912681221962
+  },
+  {
+    "rank": 2,
+    "step": 47,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10072573274374008
+  },
+  {
+    "rank": 2,
+    "step": 47,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08410200476646423
+  },
+  {
+    "rank": 2,
+    "step": 47,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06207314878702164
+  },
+  {
+    "rank": 2,
+    "step": 47,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12735722959041595
+  },
+  {
+    "rank": 2,
+    "step": 48,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.08939613401889801
+  },
+  {
+    "rank": 2,
+    "step": 48,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10050366818904877
+  },
+  {
+    "rank": 2,
+    "step": 48,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08542849868535995
+  },
+  {
+    "rank": 2,
+    "step": 48,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.06289216130971909
+  },
+  {
+    "rank": 2,
+    "step": 48,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12274183332920074
+  },
+  {
+    "rank": 3,
+    "step": 0,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1855800598859787
+  },
+  {
+    "rank": 3,
+    "step": 0,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.16048529744148254
+  },
+  {
+    "rank": 3,
+    "step": 0,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.20022810995578766
+  },
+  {
+    "rank": 3,
+    "step": 0,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.12843306362628937
+  },
+  {
+    "rank": 3,
+    "step": 0,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1635141670703888
+  },
+  {
+    "rank": 3,
+    "step": 1,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1852055788040161
+  },
+  {
+    "rank": 3,
+    "step": 1,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.17001450061798096
+  },
+  {
+    "rank": 3,
+    "step": 1,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.20804733037948608
+  },
+  {
+    "rank": 3,
+    "step": 1,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.14034375548362732
+  },
+  {
+    "rank": 3,
+    "step": 1,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1896866410970688
+  },
+  {
+    "rank": 3,
+    "step": 2,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.18707655370235443
+  },
+  {
+    "rank": 3,
+    "step": 2,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1682152897119522
+  },
+  {
+    "rank": 3,
+    "step": 2,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.2038736641407013
+  },
+  {
+    "rank": 3,
+    "step": 2,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.14330534636974335
+  },
+  {
+    "rank": 3,
+    "step": 2,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.191313698887825
+  },
+  {
+    "rank": 3,
+    "step": 3,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1910240203142166
+  },
+  {
+    "rank": 3,
+    "step": 3,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.16411192715168
+  },
+  {
+    "rank": 3,
+    "step": 3,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.19869323074817657
+  },
+  {
+    "rank": 3,
+    "step": 3,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1343967169523239
+  },
+  {
+    "rank": 3,
+    "step": 3,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.17551271617412567
+  },
+  {
+    "rank": 3,
+    "step": 4,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1961841583251953
+  },
+  {
+    "rank": 3,
+    "step": 4,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1575710028409958
+  },
+  {
+    "rank": 3,
+    "step": 4,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1900823712348938
+  },
+  {
+    "rank": 3,
+    "step": 4,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.12489162385463715
+  },
+  {
+    "rank": 3,
+    "step": 4,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16865816712379456
+  },
+  {
+    "rank": 3,
+    "step": 5,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.19900444149971008
+  },
+  {
+    "rank": 3,
+    "step": 5,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.15554672479629517
+  },
+  {
+    "rank": 3,
+    "step": 5,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.18684998154640198
+  },
+  {
+    "rank": 3,
+    "step": 5,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.12217243015766144
+  },
+  {
+    "rank": 3,
+    "step": 5,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1653914600610733
+  },
+  {
+    "rank": 3,
+    "step": 6,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.19940367341041565
+  },
+  {
+    "rank": 3,
+    "step": 6,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.15292298793792725
+  },
+  {
+    "rank": 3,
+    "step": 6,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1797964721918106
+  },
+  {
+    "rank": 3,
+    "step": 6,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1186598688364029
+  },
+  {
+    "rank": 3,
+    "step": 6,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.16108907759189606
+  },
+  {
+    "rank": 3,
+    "step": 7,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.19833891093730927
+  },
+  {
+    "rank": 3,
+    "step": 7,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1503244936466217
+  },
+  {
+    "rank": 3,
+    "step": 7,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1720062792301178
+  },
+  {
+    "rank": 3,
+    "step": 7,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.1151854395866394
+  },
+  {
+    "rank": 3,
+    "step": 7,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15709178149700165
+  },
+  {
+    "rank": 3,
+    "step": 8,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.19359564781188965
+  },
+  {
+    "rank": 3,
+    "step": 8,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.14146599173545837
+  },
+  {
+    "rank": 3,
+    "step": 8,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1552615761756897
+  },
+  {
+    "rank": 3,
+    "step": 8,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10894842445850372
+  },
+  {
+    "rank": 3,
+    "step": 8,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15411947667598724
+  },
+  {
+    "rank": 3,
+    "step": 9,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.18822306394577026
+  },
+  {
+    "rank": 3,
+    "step": 9,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.13247160613536835
+  },
+  {
+    "rank": 3,
+    "step": 9,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.13892734050750732
+  },
+  {
+    "rank": 3,
+    "step": 9,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.10377580672502518
+  },
+  {
+    "rank": 3,
+    "step": 9,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.15151241421699524
+  },
+  {
+    "rank": 3,
+    "step": 10,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.18238651752471924
+  },
+  {
+    "rank": 3,
+    "step": 10,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.12345395237207413
+  },
+  {
+    "rank": 3,
+    "step": 10,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.12224287539720535
+  },
+  {
+    "rank": 3,
+    "step": 10,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09920797497034073
+  },
+  {
+    "rank": 3,
+    "step": 10,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1490059345960617
+  },
+  {
+    "rank": 3,
+    "step": 11,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.17823828756809235
+  },
+  {
+    "rank": 3,
+    "step": 11,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11740868538618088
+  },
+  {
+    "rank": 3,
+    "step": 11,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.11322902888059616
+  },
+  {
+    "rank": 3,
+    "step": 11,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09589051455259323
+  },
+  {
+    "rank": 3,
+    "step": 11,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14787858724594116
+  },
+  {
+    "rank": 3,
+    "step": 12,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1755344122648239
+  },
+  {
+    "rank": 3,
+    "step": 12,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11506804823875427
+  },
+  {
+    "rank": 3,
+    "step": 12,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10976472496986389
+  },
+  {
+    "rank": 3,
+    "step": 12,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09409220516681671
+  },
+  {
+    "rank": 3,
+    "step": 12,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1468154639005661
+  },
+  {
+    "rank": 3,
+    "step": 13,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.17413194477558136
+  },
+  {
+    "rank": 3,
+    "step": 13,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11396260559558868
+  },
+  {
+    "rank": 3,
+    "step": 13,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.1072545275092125
+  },
+  {
+    "rank": 3,
+    "step": 13,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09332972019910812
+  },
+  {
+    "rank": 3,
+    "step": 13,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14563600718975067
+  },
+  {
+    "rank": 3,
+    "step": 14,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.17315532267093658
+  },
+  {
+    "rank": 3,
+    "step": 14,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11311125755310059
+  },
+  {
+    "rank": 3,
+    "step": 14,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10497475415468216
+  },
+  {
+    "rank": 3,
+    "step": 14,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09297283738851547
+  },
+  {
+    "rank": 3,
+    "step": 14,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1449282020330429
+  },
+  {
+    "rank": 3,
+    "step": 15,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.17182068526744843
+  },
+  {
+    "rank": 3,
+    "step": 15,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11214685440063477
+  },
+  {
+    "rank": 3,
+    "step": 15,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10301599651575089
+  },
+  {
+    "rank": 3,
+    "step": 15,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09248287975788116
+  },
+  {
+    "rank": 3,
+    "step": 15,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14433003962039948
+  },
+  {
+    "rank": 3,
+    "step": 16,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1705755591392517
+  },
+  {
+    "rank": 3,
+    "step": 16,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.11117730289697647
+  },
+  {
+    "rank": 3,
+    "step": 16,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.10126876085996628
+  },
+  {
+    "rank": 3,
+    "step": 16,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09208526462316513
+  },
+  {
+    "rank": 3,
+    "step": 16,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14436079561710358
+  },
+  {
+    "rank": 3,
+    "step": 17,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16907471418380737
+  },
+  {
+    "rank": 3,
+    "step": 17,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10977676510810852
+  },
+  {
+    "rank": 3,
+    "step": 17,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0994926169514656
+  },
+  {
+    "rank": 3,
+    "step": 17,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09144456684589386
+  },
+  {
+    "rank": 3,
+    "step": 17,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14464613795280457
+  },
+  {
+    "rank": 3,
+    "step": 18,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16741323471069336
+  },
+  {
+    "rank": 3,
+    "step": 18,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10818956792354584
+  },
+  {
+    "rank": 3,
+    "step": 18,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09788364917039871
+  },
+  {
+    "rank": 3,
+    "step": 18,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.09081574529409409
+  },
+  {
+    "rank": 3,
+    "step": 18,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14497455954551697
+  },
+  {
+    "rank": 3,
+    "step": 19,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1657237410545349
+  },
+  {
+    "rank": 3,
+    "step": 19,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.1065240278840065
+  },
+  {
+    "rank": 3,
+    "step": 19,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09631595760583878
+  },
+  {
+    "rank": 3,
+    "step": 19,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08952242136001587
+  },
+  {
+    "rank": 3,
+    "step": 19,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14486075937747955
+  },
+  {
+    "rank": 3,
+    "step": 20,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16397209465503693
+  },
+  {
+    "rank": 3,
+    "step": 20,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10521163791418076
+  },
+  {
+    "rank": 3,
+    "step": 20,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09492461383342743
+  },
+  {
+    "rank": 3,
+    "step": 20,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08838975429534912
+  },
+  {
+    "rank": 3,
+    "step": 20,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14482907950878143
+  },
+  {
+    "rank": 3,
+    "step": 21,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1623181402683258
+  },
+  {
+    "rank": 3,
+    "step": 21,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10375229269266129
+  },
+  {
+    "rank": 3,
+    "step": 21,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09357711672782898
+  },
+  {
+    "rank": 3,
+    "step": 21,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08751849830150604
+  },
+  {
+    "rank": 3,
+    "step": 21,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1444512903690338
+  },
+  {
+    "rank": 3,
+    "step": 22,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.16064207255840302
+  },
+  {
+    "rank": 3,
+    "step": 22,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10259314626455307
+  },
+  {
+    "rank": 3,
+    "step": 22,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09232064336538315
+  },
+  {
+    "rank": 3,
+    "step": 22,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08642026036977768
+  },
+  {
+    "rank": 3,
+    "step": 22,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1439114212989807
+  },
+  {
+    "rank": 3,
+    "step": 23,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15886981785297394
+  },
+  {
+    "rank": 3,
+    "step": 23,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10149385035037994
+  },
+  {
+    "rank": 3,
+    "step": 23,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09128223359584808
+  },
+  {
+    "rank": 3,
+    "step": 23,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08543003350496292
+  },
+  {
+    "rank": 3,
+    "step": 23,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14347811043262482
+  },
+  {
+    "rank": 3,
+    "step": 24,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15725386142730713
+  },
+  {
+    "rank": 3,
+    "step": 24,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.10054860264062881
+  },
+  {
+    "rank": 3,
+    "step": 24,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.09027737379074097
+  },
+  {
+    "rank": 3,
+    "step": 24,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08462053537368774
+  },
+  {
+    "rank": 3,
+    "step": 24,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1432381421327591
+  },
+  {
+    "rank": 3,
+    "step": 25,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15553003549575806
+  },
+  {
+    "rank": 3,
+    "step": 25,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09963388741016388
+  },
+  {
+    "rank": 3,
+    "step": 25,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08904850482940674
+  },
+  {
+    "rank": 3,
+    "step": 25,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08386527746915817
+  },
+  {
+    "rank": 3,
+    "step": 25,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14258116483688354
+  },
+  {
+    "rank": 3,
+    "step": 26,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.15414434671401978
+  },
+  {
+    "rank": 3,
+    "step": 26,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0991058200597763
+  },
+  {
+    "rank": 3,
+    "step": 26,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08817261457443237
+  },
+  {
+    "rank": 3,
+    "step": 26,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08293986320495605
+  },
+  {
+    "rank": 3,
+    "step": 26,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14184130728244781
+  },
+  {
+    "rank": 3,
+    "step": 27,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1525917649269104
+  },
+  {
+    "rank": 3,
+    "step": 27,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09810288995504379
+  },
+  {
+    "rank": 3,
+    "step": 27,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08694044500589371
+  },
+  {
+    "rank": 3,
+    "step": 27,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08214610815048218
+  },
+  {
+    "rank": 3,
+    "step": 27,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.14070667326450348
+  },
+  {
+    "rank": 3,
+    "step": 28,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1511300802230835
+  },
+  {
+    "rank": 3,
+    "step": 28,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09693047404289246
+  },
+  {
+    "rank": 3,
+    "step": 28,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08583994209766388
+  },
+  {
+    "rank": 3,
+    "step": 28,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08160804212093353
+  },
+  {
+    "rank": 3,
+    "step": 28,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13993170857429504
+  },
+  {
+    "rank": 3,
+    "step": 29,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14976932108402252
+  },
+  {
+    "rank": 3,
+    "step": 29,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09571462124586105
+  },
+  {
+    "rank": 3,
+    "step": 29,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08480613678693771
+  },
+  {
+    "rank": 3,
+    "step": 29,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08113993704319
+  },
+  {
+    "rank": 3,
+    "step": 29,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13926517963409424
+  },
+  {
+    "rank": 3,
+    "step": 30,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14850197732448578
+  },
+  {
+    "rank": 3,
+    "step": 30,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09431222826242447
+  },
+  {
+    "rank": 3,
+    "step": 30,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0838799998164177
+  },
+  {
+    "rank": 3,
+    "step": 30,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0806591585278511
+  },
+  {
+    "rank": 3,
+    "step": 30,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13840363919734955
+  },
+  {
+    "rank": 3,
+    "step": 31,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14737612009048462
+  },
+  {
+    "rank": 3,
+    "step": 31,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09300509095191956
+  },
+  {
+    "rank": 3,
+    "step": 31,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0829242616891861
+  },
+  {
+    "rank": 3,
+    "step": 31,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08047910034656525
+  },
+  {
+    "rank": 3,
+    "step": 31,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1379118114709854
+  },
+  {
+    "rank": 3,
+    "step": 32,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14629416167736053
+  },
+  {
+    "rank": 3,
+    "step": 32,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09170977026224136
+  },
+  {
+    "rank": 3,
+    "step": 32,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08200009167194366
+  },
+  {
+    "rank": 3,
+    "step": 32,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08036411553621292
+  },
+  {
+    "rank": 3,
+    "step": 32,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13700346648693085
+  },
+  {
+    "rank": 3,
+    "step": 33,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14513452351093292
+  },
+  {
+    "rank": 3,
+    "step": 33,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.09029486775398254
+  },
+  {
+    "rank": 3,
+    "step": 33,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08113980293273926
+  },
+  {
+    "rank": 3,
+    "step": 33,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08019869029521942
+  },
+  {
+    "rank": 3,
+    "step": 33,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13602617383003235
+  },
+  {
+    "rank": 3,
+    "step": 34,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14382342994213104
+  },
+  {
+    "rank": 3,
+    "step": 34,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08880933374166489
+  },
+  {
+    "rank": 3,
+    "step": 34,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.08017881959676743
+  },
+  {
+    "rank": 3,
+    "step": 34,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08006764203310013
+  },
+  {
+    "rank": 3,
+    "step": 34,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13485510647296906
+  },
+  {
+    "rank": 3,
+    "step": 35,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14244134724140167
+  },
+  {
+    "rank": 3,
+    "step": 35,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08754003047943115
+  },
+  {
+    "rank": 3,
+    "step": 35,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07923997193574905
+  },
+  {
+    "rank": 3,
+    "step": 35,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.08006016165018082
+  },
+  {
+    "rank": 3,
+    "step": 35,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13377447426319122
+  },
+  {
+    "rank": 3,
+    "step": 36,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.14101512730121613
+  },
+  {
+    "rank": 3,
+    "step": 36,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08594649285078049
+  },
+  {
+    "rank": 3,
+    "step": 36,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07832726091146469
+  },
+  {
+    "rank": 3,
+    "step": 36,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07969155162572861
+  },
+  {
+    "rank": 3,
+    "step": 36,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13289114832878113
+  },
+  {
+    "rank": 3,
+    "step": 37,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13933497667312622
+  },
+  {
+    "rank": 3,
+    "step": 37,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0845874696969986
+  },
+  {
+    "rank": 3,
+    "step": 37,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07733967900276184
+  },
+  {
+    "rank": 3,
+    "step": 37,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07935047149658203
+  },
+  {
+    "rank": 3,
+    "step": 37,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13217028975486755
+  },
+  {
+    "rank": 3,
+    "step": 38,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13762348890304565
+  },
+  {
+    "rank": 3,
+    "step": 38,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08307114988565445
+  },
+  {
+    "rank": 3,
+    "step": 38,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07636132091283798
+  },
+  {
+    "rank": 3,
+    "step": 38,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07870369404554367
+  },
+  {
+    "rank": 3,
+    "step": 38,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13124963641166687
+  },
+  {
+    "rank": 3,
+    "step": 39,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1356126219034195
+  },
+  {
+    "rank": 3,
+    "step": 39,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.08148558437824249
+  },
+  {
+    "rank": 3,
+    "step": 39,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07523518055677414
+  },
+  {
+    "rank": 3,
+    "step": 39,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07785304635763168
+  },
+  {
+    "rank": 3,
+    "step": 39,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.13025140762329102
+  },
+  {
+    "rank": 3,
+    "step": 40,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13335561752319336
+  },
+  {
+    "rank": 3,
+    "step": 40,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.0796305239200592
+  },
+  {
+    "rank": 3,
+    "step": 40,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.0739588588476181
+  },
+  {
+    "rank": 3,
+    "step": 40,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07674038410186768
+  },
+  {
+    "rank": 3,
+    "step": 40,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12887507677078247
+  },
+  {
+    "rank": 3,
+    "step": 41,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.13125379383563995
+  },
+  {
+    "rank": 3,
+    "step": 41,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07798098772764206
+  },
+  {
+    "rank": 3,
+    "step": 41,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07276017218828201
+  },
+  {
+    "rank": 3,
+    "step": 41,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07581052929162979
+  },
+  {
+    "rank": 3,
+    "step": 41,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1273738294839859
+  },
+  {
+    "rank": 3,
+    "step": 42,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12901127338409424
+  },
+  {
+    "rank": 3,
+    "step": 42,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07620236277580261
+  },
+  {
+    "rank": 3,
+    "step": 42,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07136181741952896
+  },
+  {
+    "rank": 3,
+    "step": 42,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07507109642028809
+  },
+  {
+    "rank": 3,
+    "step": 42,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12544666230678558
+  },
+  {
+    "rank": 3,
+    "step": 43,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.1266539990901947
+  },
+  {
+    "rank": 3,
+    "step": 43,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07431168854236603
+  },
+  {
+    "rank": 3,
+    "step": 43,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.07001413404941559
+  },
+  {
+    "rank": 3,
+    "step": 43,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.074528269469738
+  },
+  {
+    "rank": 3,
+    "step": 43,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12340473383665085
+  },
+  {
+    "rank": 3,
+    "step": 44,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12458407878875732
+  },
+  {
+    "rank": 3,
+    "step": 44,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07236034423112869
+  },
+  {
+    "rank": 3,
+    "step": 44,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.06871865689754486
+  },
+  {
+    "rank": 3,
+    "step": 44,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07411012053489685
+  },
+  {
+    "rank": 3,
+    "step": 44,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.12151746451854706
+  },
+  {
+    "rank": 3,
+    "step": 45,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12234257906675339
+  },
+  {
+    "rank": 3,
+    "step": 45,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.07040119916200638
+  },
+  {
+    "rank": 3,
+    "step": 45,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.06741071492433548
+  },
+  {
+    "rank": 3,
+    "step": 45,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.0738840401172638
+  },
+  {
+    "rank": 3,
+    "step": 45,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11938580125570297
+  },
+  {
+    "rank": 3,
+    "step": 46,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.12042918056249619
+  },
+  {
+    "rank": 3,
+    "step": 46,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.06843842566013336
+  },
+  {
+    "rank": 3,
+    "step": 46,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.06619603931903839
+  },
+  {
+    "rank": 3,
+    "step": 46,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07367833703756332
+  },
+  {
+    "rank": 3,
+    "step": 46,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.11686399579048157
+  },
+  {
+    "rank": 3,
+    "step": 47,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11870314180850983
+  },
+  {
+    "rank": 3,
+    "step": 47,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.06646287441253662
+  },
+  {
+    "rank": 3,
+    "step": 47,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.06530903279781342
+  },
+  {
+    "rank": 3,
+    "step": 47,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07363086938858032
+  },
+  {
+    "rank": 3,
+    "step": 47,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.1139601618051529
+  },
+  {
+    "rank": 3,
+    "step": 48,
+    "layer": 20,
+    "bias": 4.0,
+    "mean_mass_video": 0.11836298555135727
+  },
+  {
+    "rank": 3,
+    "step": 48,
+    "layer": 22,
+    "bias": 4.0,
+    "mean_mass_video": 0.06516122817993164
+  },
+  {
+    "rank": 3,
+    "step": 48,
+    "layer": 24,
+    "bias": 4.0,
+    "mean_mass_video": 0.06606536358594894
+  },
+  {
+    "rank": 3,
+    "step": 48,
+    "layer": 26,
+    "bias": 4.0,
+    "mean_mass_video": 0.07404818385839462
+  },
+  {
+    "rank": 3,
+    "step": 48,
+    "layer": 28,
+    "bias": 4.0,
+    "mean_mass_video": 0.10933466255664825
+  }
+]

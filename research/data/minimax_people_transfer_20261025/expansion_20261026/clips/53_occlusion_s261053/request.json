@@ -1,0 +1,17 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3",
+  "task": "t2va",
+  "prompt": "Create a 4-second 16:9 photorealistic live-action video, one continuous shot without cuts or time jumps. Keep identities, clothing, anatomy and object geometry stable. Natural small movements and realistic lighting. Respect the specified camera framing and occlusion. No subtitles, logos, watermarks or music. No mirrors or screens showing people. Location: a quiet loading dock with stacked boxes and open ground. Fixed medium-wide camera, even daylight. Exactly one fictional adult wearing a white shirt and dark green trousers. The person walks a short distance past a narrow opaque pillar, briefly partly occluded, then emerges on its other side. Solid objects must occlude the person correctly. No other people.",
+  "seconds": 4,
+  "conditions": [],
+  "target": {
+    "short_edge": 768,
+    "aspect_ratio": "16:9",
+    "duration_seconds": 4
+  },
+  "num_outputs_per_prompt": 1,
+  "num_inference_steps": 50,
+  "flow_shift": 12.0,
+  "audio_flow_shift": 3.0,
+  "seed": 261053
+}

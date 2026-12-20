@@ -1,0 +1,4 @@
+{
+  "@ROOT@/runtime/envs/minimax_h3/lib/python3.12/site-packages/sglang/multimodal_gen/runtime/models/dits/minimax_h3.py": "5f87319969c446685ee93d422fc34a7c040defb238eff2274d664f2f8310e997",
+  "@ROOT@/models/MiniMax-H3/FL2VA/transformer/config.json": "f619093a231fcfbcc3d035bec26c50ad864e7331a500d5c519f5045dc1e50458"
+}

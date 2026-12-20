@@ -1,0 +1,3402 @@
+[
+  {
+    "clip": "05_park_s250125",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.525308336343125,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_126",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.39630164407836443,
+            "pred_area": 41984,
+            "gt_area": 43115
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.46596194503171245,
+            "pred_area": 58368,
+            "gt_area": 45642
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_127",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.42004912855304716,
+            "pred_area": 40960,
+            "gt_area": 44020
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5025289764191899,
+            "pred_area": 55296,
+            "gt_area": 53726
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_128",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6743635287152161,
+            "pred_area": 39936,
+            "gt_area": 42076
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6695231057092093,
+            "pred_area": 54272,
+            "gt_area": 51908
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_129",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.4945960798681077,
+            "pred_area": 39936,
+            "gt_area": 41654
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5791422823701536,
+            "pred_area": 53248,
+            "gt_area": 50369
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "05_park_s250125",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.5838226182480128,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_126",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.39630164407836443,
+            "pred_area": 41984,
+            "gt_area": 43115
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.46596194503171245,
+            "pred_area": 58368,
+            "gt_area": 45642
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_127",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.47136856068980765,
+            "pred_area": 35840,
+            "gt_area": 44020
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6243761271652057,
+            "pred_area": 62464,
+            "gt_area": 53726
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_128",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6829025018701688,
+            "pred_area": 38912,
+            "gt_area": 42076
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6918874542876334,
+            "pred_area": 61440,
+            "gt_area": 51908
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_129",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6694848522524762,
+            "pred_area": 38912,
+            "gt_area": 41654
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.668297860608734,
+            "pred_area": 70656,
+            "gt_area": 50369
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "20_park_s250200",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.7032353360846719,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_501",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7198768856632595,
+            "pred_area": 115712,
+            "gt_area": 110598
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7441843272548053,
+            "pred_area": 108544,
+            "gt_area": 103793
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_502",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7781868457436303,
+            "pred_area": 109099,
+            "gt_area": 115975
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.23904724201636315,
+            "pred_area": 14336,
+            "gt_area": 4443
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_503",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.8400494572148434,
+            "pred_area": 118784,
+            "gt_area": 117839
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.8185015892790077,
+            "pred_area": 98304,
+            "gt_area": 100220
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_504",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7717950735814905,
+            "pred_area": 110592,
+            "gt_area": 114550
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7142412679239758,
+            "pred_area": 97280,
+            "gt_area": 90054
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "20_park_s250200",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.7631244937314667,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_501",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7198768856632595,
+            "pred_area": 115712,
+            "gt_area": 110598
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7441843272548053,
+            "pred_area": 108544,
+            "gt_area": 103793
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_502",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.8319091279706472,
+            "pred_area": 113195,
+            "gt_area": 115975
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.45163143382352944,
+            "pred_area": 8192,
+            "gt_area": 4443
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_503",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.8339097973487735,
+            "pred_area": 122880,
+            "gt_area": 117839
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.8554112633797503,
+            "pred_area": 101376,
+            "gt_area": 100220
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_504",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.8513525005218279,
+            "pred_area": 124928,
+            "gt_area": 114550
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.816720613889141,
+            "pred_area": 90112,
+            "gt_area": 90054
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "12_park_s250160",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.5814124130259076,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_301",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.45086073997944504,
+            "pred_area": 44032,
+            "gt_area": 46316
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5981808037162469,
+            "pred_area": 65536,
+            "gt_area": 57631
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_302",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.2784967320261438,
+            "pred_area": 16378,
+            "gt_area": 22744
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6370709078860173,
+            "pred_area": 65493,
+            "gt_area": 58024
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_303",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.68626470745773,
+            "pred_area": 48128,
+            "gt_area": 46318
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6642426562051479,
+            "pred_area": 65536,
+            "gt_area": 56215
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_304",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6597646645591851,
+            "pred_area": 48669,
+            "gt_area": 45838
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6764180923773454,
+            "pred_area": 59392,
+            "gt_area": 56135
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "12_park_s250160",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.6121142991243085,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_301",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.45086073997944504,
+            "pred_area": 44032,
+            "gt_area": 46316
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5981808037162469,
+            "pred_area": 65536,
+            "gt_area": 57631
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_302",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.30200809014735625,
+            "pred_area": 13306,
+            "gt_area": 22744
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6708585095669688,
+            "pred_area": 74709,
+            "gt_area": 58024
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_303",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7605655272283831,
+            "pred_area": 46080,
+            "gt_area": 46318
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.681737634187683,
+            "pred_area": 74752,
+            "gt_area": 56215
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_304",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7289555125725339,
+            "pred_area": 43549,
+            "gt_area": 45838
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7037475755958502,
+            "pred_area": 74752,
+            "gt_area": 56135
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "17_park_s250185",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.5118839456854183,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_426",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5871611397501988,
+            "pred_area": 33792,
+            "gt_area": 28093
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4506068732892809,
+            "pred_area": 22528,
+            "gt_area": 29939
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_427",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5070936577511406,
+            "pred_area": 40960,
+            "gt_area": 43279
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.3705140640155189,
+            "pred_area": 25600,
+            "gt_area": 33746
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_428",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7030991050712628,
+            "pred_area": 38912,
+            "gt_area": 43300
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.47855662432906415,
+            "pred_area": 20480,
+            "gt_area": 35164
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_429",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.531859887463882,
+            "pred_area": 29696,
+            "gt_area": 30742
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.46618021381299846,
+            "pred_area": 17408,
+            "gt_area": 25793
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "17_park_s250185",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.5650216284810602,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_426",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5871611397501988,
+            "pred_area": 33792,
+            "gt_area": 28093
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4506068732892809,
+            "pred_area": 22528,
+            "gt_area": 29939
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_427",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5839418453914442,
+            "pred_area": 53248,
+            "gt_area": 43279
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.423562965195817,
+            "pred_area": 27648,
+            "gt_area": 33746
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_428",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6169603664355239,
+            "pred_area": 58368,
+            "gt_area": 43300
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5310489761398293,
+            "pred_area": 24576,
+            "gt_area": 35164
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_429",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6820886286829454,
+            "pred_area": 39936,
+            "gt_area": 30742
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6448022329634421,
+            "pred_area": 22528,
+            "gt_area": 25793
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "02_table_s250111",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2,
+      3
+    ],
+    "visible_queries": 12,
+    "mean_visible_iou": 0.5127329445659351,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_056",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5673415268499159,
+            "pred_area": 60416,
+            "gt_area": 62520
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4300121182245774,
+            "pred_area": 22528,
+            "gt_area": 47095
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.594095846970874,
+            "pred_area": 56320,
+            "gt_area": 68850
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_057",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6058046534173533,
+            "pred_area": 69632,
+            "gt_area": 62879
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.3919640179910045,
+            "pred_area": 22528,
+            "gt_area": 47105
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.5870632876051727,
+            "pred_area": 56320,
+            "gt_area": 68739
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_058",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6341421937340571,
+            "pred_area": 62464,
+            "gt_area": 62458
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.2777962034453831,
+            "pred_area": 18432,
+            "gt_area": 47064
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.6046408080705281,
+            "pred_area": 57344,
+            "gt_area": 68792
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_059",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5990235009115656,
+            "pred_area": 65536,
+            "gt_area": 62517
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.31827284616642143,
+            "pred_area": 17408,
+            "gt_area": 47103
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.5426383314043685,
+            "pred_area": 56320,
+            "gt_area": 68970
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "02_table_s250111",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2,
+      3
+    ],
+    "visible_queries": 12,
+    "mean_visible_iou": 0.5323070205676163,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_056",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5673415268499159,
+            "pred_area": 60416,
+            "gt_area": 62520
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4300121182245774,
+            "pred_area": 22528,
+            "gt_area": 47095
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.594095846970874,
+            "pred_area": 56320,
+            "gt_area": 68850
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_057",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6077334659856105,
+            "pred_area": 69632,
+            "gt_area": 62879
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.44947728145916327,
+            "pred_area": 24576,
+            "gt_area": 47105
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.6126857844516641,
+            "pred_area": 57344,
+            "gt_area": 68739
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_058",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6346198053689561,
+            "pred_area": 65536,
+            "gt_area": 62458
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.2574403832135791,
+            "pred_area": 13312,
+            "gt_area": 47064
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.6280823616968494,
+            "pred_area": 62464,
+            "gt_area": 68792
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_059",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6592267783308314,
+            "pred_area": 63488,
+            "gt_area": 62517
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.30036431768502136,
+            "pred_area": 15360,
+            "gt_area": 47103
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.6466045765743539,
+            "pred_area": 64512,
+            "gt_area": 68970
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "16_table_s250181",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2,
+      3
+    ],
+    "visible_queries": 12,
+    "mean_visible_iou": 0.5172290814808468,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_406",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7077774218405035,
+            "pred_area": 96253,
+            "gt_area": 100997
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4867580564128328,
+            "pred_area": 41981,
+            "gt_area": 61594
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.4434012822294119,
+            "pred_area": 27648,
+            "gt_area": 45072
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_407",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6955008056638586,
+            "pred_area": 102400,
+            "gt_area": 100682
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.45883787420114364,
+            "pred_area": 42959,
+            "gt_area": 61132
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.42460116356854716,
+            "pred_area": 25600,
+            "gt_area": 44677
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_408",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.691942756663591,
+            "pred_area": 97280,
+            "gt_area": 97087
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.46384086261386875,
+            "pred_area": 40954,
+            "gt_area": 61408
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.3720665946928803,
+            "pred_area": 27648,
+            "gt_area": 44793
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_409",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7172618796287695,
+            "pred_area": 99326,
+            "gt_area": 104027
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4155135637716036,
+            "pred_area": 41957,
+            "gt_area": 61568
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.3292467164831505,
+            "pred_area": 19456,
+            "gt_area": 44405
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "16_table_s250181",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2,
+      3
+    ],
+    "visible_queries": 12,
+    "mean_visible_iou": 0.5124106444503853,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_406",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7077774218405035,
+            "pred_area": 96253,
+            "gt_area": 100997
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4867580564128328,
+            "pred_area": 41981,
+            "gt_area": 61594
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.4434012822294119,
+            "pred_area": 27648,
+            "gt_area": 45072
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_407",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6971877366878519,
+            "pred_area": 105472,
+            "gt_area": 100682
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.3834441192161839,
+            "pred_area": 34814,
+            "gt_area": 61132
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.44225950226677124,
+            "pred_area": 30720,
+            "gt_area": 44677
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_408",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.679058198461916,
+            "pred_area": 101376,
+            "gt_area": 97087
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.38867367088225985,
+            "pred_area": 30718,
+            "gt_area": 61408
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.47983372003093583,
+            "pred_area": 31744,
+            "gt_area": 44793
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_409",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7116853046948125,
+            "pred_area": 104446,
+            "gt_area": 104027
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.30045683157758213,
+            "pred_area": 28672,
+            "gt_area": 61568
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.42839188910356213,
+            "pred_area": 31744,
+            "gt_area": 44405
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "06_table_s250131",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2,
+      3
+    ],
+    "visible_queries": 12,
+    "mean_visible_iou": 0.39954031491873554,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_156",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.42561874284372153,
+            "pred_area": 15360,
+            "gt_area": 33198
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.3417902164433521,
+            "pred_area": 6144,
+            "gt_area": 10780
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.4162914769030579,
+            "pred_area": 19456,
+            "gt_area": 34965
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_157",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.4018213356461405,
+            "pred_area": 16384,
+            "gt_area": 32105
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.3925752703887752,
+            "pred_area": 8192,
+            "gt_area": 10864
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.4565677419354839,
+            "pred_area": 21504,
+            "gt_area": 34938
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_158",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.4517782396993081,
+            "pred_area": 18432,
+            "gt_area": 32553
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.3916144999272092,
+            "pred_area": 7168,
+            "gt_area": 11950
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.32035485460818136,
+            "pred_area": 13312,
+            "gt_area": 34910
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_159",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.3900224183433128,
+            "pred_area": 16384,
+            "gt_area": 32599
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.43034129965630247,
+            "pred_area": 7168,
+            "gt_area": 10727
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.3757076826299811,
+            "pred_area": 15360,
+            "gt_area": 34940
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "06_table_s250131",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2,
+      3
+    ],
+    "visible_queries": 12,
+    "mean_visible_iou": 0.38709396723716427,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_156",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.42561874284372153,
+            "pred_area": 15360,
+            "gt_area": 33198
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.3417902164433521,
+            "pred_area": 6144,
+            "gt_area": 10780
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.4162914769030579,
+            "pred_area": 19456,
+            "gt_area": 34965
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_157",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.44053306512446566,
+            "pred_area": 19456,
+            "gt_area": 32105
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.2888754167929676,
+            "pred_area": 6144,
+            "gt_area": 10864
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.4415223198303638,
+            "pred_area": 17408,
+            "gt_area": 34938
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_158",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5065737892768831,
+            "pred_area": 17408,
+            "gt_area": 32553
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4231555765298097,
+            "pred_area": 6144,
+            "gt_area": 11950
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.3559217185918344,
+            "pred_area": 13312,
+            "gt_area": 34910
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_159",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.4130663856691254,
+            "pred_area": 14336,
+            "gt_area": 32599
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.3158681391679814,
+            "pred_area": 5120,
+            "gt_area": 10727
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.2759107596724089,
+            "pred_area": 10240,
+            "gt_area": 34940
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "13_table_s250166",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2,
+      3
+    ],
+    "visible_queries": 12,
+    "mean_visible_iou": 0.6962358424132512,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_331",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6395230165977333,
+            "pred_area": 67584,
+            "gt_area": 85031
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7767868147135606,
+            "pred_area": 155648,
+            "gt_area": 161512
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.7471011858665361,
+            "pred_area": 157696,
+            "gt_area": 173937
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_332",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5768450680905667,
+            "pred_area": 67584,
+            "gt_area": 84796
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7073514953537788,
+            "pred_area": 156672,
+            "gt_area": 166335
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.7761992831306568,
+            "pred_area": 152576,
+            "gt_area": 172996
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_333",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6337906122108077,
+            "pred_area": 71680,
+            "gt_area": 84811
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6878809207267798,
+            "pred_area": 161792,
+            "gt_area": 161952
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.7074413809230246,
+            "pred_area": 147456,
+            "gt_area": 173823
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_334",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6142250037000233,
+            "pred_area": 67584,
+            "gt_area": 85112
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7389142376184992,
+            "pred_area": 151552,
+            "gt_area": 162482
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.7487710900270468,
+            "pred_area": 152576,
+            "gt_area": 173297
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "13_table_s250166",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2,
+      3
+    ],
+    "visible_queries": 12,
+    "mean_visible_iou": 0.6839571846415374,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_331",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6395230165977333,
+            "pred_area": 67584,
+            "gt_area": 85031
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7767868147135606,
+            "pred_area": 155648,
+            "gt_area": 161512
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.7471011858665361,
+            "pred_area": 157696,
+            "gt_area": 173937
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_332",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5689549359985973,
+            "pred_area": 58368,
+            "gt_area": 84796
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6816123256548756,
+            "pred_area": 168960,
+            "gt_area": 166335
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.7314712389380531,
+            "pred_area": 152576,
+            "gt_area": 172996
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_333",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6410385879871187,
+            "pred_area": 61440,
+            "gt_area": 84811
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6781850614275305,
+            "pred_area": 172032,
+            "gt_area": 161952
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.7387853971439515,
+            "pred_area": 148480,
+            "gt_area": 173823
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_334",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5429221401967126,
+            "pred_area": 53248,
+            "gt_area": 85112
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6862580010346822,
+            "pred_area": 169984,
+            "gt_area": 162482
+          },
+          {
+            "id": 3,
+            "visible_gt": true,
+            "iou": 0.7748475101390966,
+            "pred_area": 156672,
+            "gt_area": 173297
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "20_occlusion_s250202",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 6,
+    "mean_visible_iou": 0.4798195981986697,
+    "absent_queries": 2,
+    "absent_pred_pixels": 3072,
+    "frames": [
+      {
+        "frame": 48,
+        "key": "base_511",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.0,
+            "pred_area": 7168,
+            "gt_area": 3088
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6072154750783096,
+            "pred_area": 25600,
+            "gt_area": 32893
+          }
+        ]
+      },
+      {
+        "frame": 96,
+        "key": "base_512",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": false,
+            "iou": null,
+            "pred_area": 0,
+            "gt_area": 0
+          },
+          {
+            "id": 2,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 3072,
+            "gt_area": 0
+          }
+        ]
+      },
+      {
+        "frame": 144,
+        "key": "base_513",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6852821128451381,
+            "pred_area": 36864,
+            "gt_area": 33328
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5064550158235797,
+            "pred_area": 13312,
+            "gt_area": 16677
+          }
+        ]
+      },
+      {
+        "frame": 191,
+        "key": "base_514",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.43566557211417023,
+            "pred_area": 16384,
+            "gt_area": 12035
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6442994133308202,
+            "pred_area": 35184,
+            "gt_area": 34605
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "20_occlusion_s250202",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 6,
+    "mean_visible_iou": 0.45822128047075933,
+    "absent_queries": 2,
+    "absent_pred_pixels": 1024,
+    "frames": [
+      {
+        "frame": 48,
+        "key": "base_511",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.0,
+            "pred_area": 7168,
+            "gt_area": 3088
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6072154750783096,
+            "pred_area": 25600,
+            "gt_area": 32893
+          }
+        ]
+      },
+      {
+        "frame": 96,
+        "key": "base_512",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": false,
+            "iou": null,
+            "pred_area": 0,
+            "gt_area": 0
+          },
+          {
+            "id": 2,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 1024,
+            "gt_area": 0
+          }
+        ]
+      },
+      {
+        "frame": 144,
+        "key": "base_513",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6295127846329983,
+            "pred_area": 30720,
+            "gt_area": 33328
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4383628989307223,
+            "pred_area": 18432,
+            "gt_area": 16677
+          }
+        ]
+      },
+      {
+        "frame": 191,
+        "key": "base_514",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.4534745004473606,
+            "pred_area": 17206,
+            "gt_area": 12035
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6207620237351655,
+            "pred_area": 30266,
+            "gt_area": 34605
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "06_occlusion_s250132",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 6,
+    "mean_visible_iou": 0.6545510333697813,
+    "absent_queries": 2,
+    "absent_pred_pixels": 14336,
+    "frames": [
+      {
+        "frame": 48,
+        "key": "base_161",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5539283823140059,
+            "pred_area": 43008,
+            "gt_area": 50899
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6603843497886245,
+            "pred_area": 48128,
+            "gt_area": 50454
+          }
+        ]
+      },
+      {
+        "frame": 96,
+        "key": "base_162",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 6144,
+            "gt_area": 0
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7418583749258983,
+            "pred_area": 43008,
+            "gt_area": 48079
+          }
+        ]
+      },
+      {
+        "frame": 144,
+        "key": "base_163",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.60665559682969,
+            "pred_area": 41984,
+            "gt_area": 51872
+          },
+          {
+            "id": 2,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 8192,
+            "gt_area": 0
+          }
+        ]
+      },
+      {
+        "frame": 191,
+        "key": "base_164",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6760304674598092,
+            "pred_area": 48128,
+            "gt_area": 51331
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6884490289006598,
+            "pred_area": 47104,
+            "gt_area": 43743
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "06_occlusion_s250132",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 6,
+    "mean_visible_iou": 0.5919579036904236,
+    "absent_queries": 2,
+    "absent_pred_pixels": 25600,
+    "frames": [
+      {
+        "frame": 48,
+        "key": "base_161",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5539283823140059,
+            "pred_area": 43008,
+            "gt_area": 50899
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6603843497886245,
+            "pred_area": 48128,
+            "gt_area": 50454
+          }
+        ]
+      },
+      {
+        "frame": 96,
+        "key": "base_162",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 22528,
+            "gt_area": 0
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.43771643415454636,
+            "pred_area": 24576,
+            "gt_area": 48079
+          }
+        ]
+      },
+      {
+        "frame": 144,
+        "key": "base_163",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.688625305132784,
+            "pred_area": 51200,
+            "gt_area": 51872
+          },
+          {
+            "id": 2,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 3072,
+            "gt_area": 0
+          }
+        ]
+      },
+      {
+        "frame": 191,
+        "key": "base_164",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6159471740982675,
+            "pred_area": 62464,
+            "gt_area": 51331
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5951457766543133,
+            "pred_area": 30720,
+            "gt_area": 43743
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "03_occlusion_s250117",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 6,
+    "mean_visible_iou": 0.5255325054637098,
+    "absent_queries": 2,
+    "absent_pred_pixels": 25600,
+    "frames": [
+      {
+        "frame": 48,
+        "key": "base_086",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.36970535623882006,
+            "pred_area": 48128,
+            "gt_area": 33038
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.513620168353514,
+            "pred_area": 44032,
+            "gt_area": 62598
+          }
+        ]
+      },
+      {
+        "frame": 96,
+        "key": "base_087",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 12288,
+            "gt_area": 0
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4970164633707973,
+            "pred_area": 24576,
+            "gt_area": 37893
+          }
+        ]
+      },
+      {
+        "frame": 144,
+        "key": "base_088",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6273329417906551,
+            "pred_area": 44032,
+            "gt_area": 55717
+          },
+          {
+            "id": 2,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 13312,
+            "gt_area": 0
+          }
+        ]
+      },
+      {
+        "frame": 191,
+        "key": "base_089",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6149808128081622,
+            "pred_area": 77824,
+            "gt_area": 64002
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5305392902203099,
+            "pred_area": 38912,
+            "gt_area": 55709
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "03_occlusion_s250117",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 6,
+    "mean_visible_iou": 0.5379127484195997,
+    "absent_queries": 2,
+    "absent_pred_pixels": 26624,
+    "frames": [
+      {
+        "frame": 48,
+        "key": "base_086",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.36970535623882006,
+            "pred_area": 48128,
+            "gt_area": 33038
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.513620168353514,
+            "pred_area": 44032,
+            "gt_area": 62598
+          }
+        ]
+      },
+      {
+        "frame": 96,
+        "key": "base_087",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 4096,
+            "gt_area": 0
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6622977032658204,
+            "pred_area": 30720,
+            "gt_area": 37893
+          }
+        ]
+      },
+      {
+        "frame": 144,
+        "key": "base_088",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5468587147812121,
+            "pred_area": 34816,
+            "gt_area": 55717
+          },
+          {
+            "id": 2,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 22528,
+            "gt_area": 0
+          }
+        ]
+      },
+      {
+        "frame": 191,
+        "key": "base_089",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6003636227787256,
+            "pred_area": 64512,
+            "gt_area": 64002
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5346309250995055,
+            "pred_area": 46080,
+            "gt_area": 55709
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "13_occlusion_s250167",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 6,
+    "mean_visible_iou": 0.680942452372241,
+    "absent_queries": 2,
+    "absent_pred_pixels": 14336,
+    "frames": [
+      {
+        "frame": 48,
+        "key": "base_336",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6752171303271961,
+            "pred_area": 60416,
+            "gt_area": 76337
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7852850099824797,
+            "pred_area": 88064,
+            "gt_area": 87201
+          }
+        ]
+      },
+      {
+        "frame": 96,
+        "key": "base_337",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 7168,
+            "gt_area": 0
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7073488522035811,
+            "pred_area": 57344,
+            "gt_area": 69763
+          }
+        ]
+      },
+      {
+        "frame": 144,
+        "key": "base_338",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7033556286135358,
+            "pred_area": 74752,
+            "gt_area": 75501
+          },
+          {
+            "id": 2,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 7168,
+            "gt_area": 0
+          }
+        ]
+      },
+      {
+        "frame": 191,
+        "key": "base_339",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6016111481945448,
+            "pred_area": 86016,
+            "gt_area": 89141
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6128369449121092,
+            "pred_area": 89088,
+            "gt_area": 89095
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "13_occlusion_s250167",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 6,
+    "mean_visible_iou": 0.5449719892523778,
+    "absent_queries": 2,
+    "absent_pred_pixels": 64512,
+    "frames": [
+      {
+        "frame": 48,
+        "key": "base_336",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6752171303271961,
+            "pred_area": 60416,
+            "gt_area": 76337
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7852850099824797,
+            "pred_area": 88064,
+            "gt_area": 87201
+          }
+        ]
+      },
+      {
+        "frame": 96,
+        "key": "base_337",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 38912,
+            "gt_area": 0
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.33117898322119543,
+            "pred_area": 25600,
+            "gt_area": 69763
+          }
+        ]
+      },
+      {
+        "frame": 144,
+        "key": "base_338",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5092166728711587,
+            "pred_area": 50176,
+            "gt_area": 75501
+          },
+          {
+            "id": 2,
+            "visible_gt": false,
+            "iou": 0.0,
+            "pred_area": 25600,
+            "gt_area": 0
+          }
+        ]
+      },
+      {
+        "frame": 191,
+        "key": "base_339",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5002314795330005,
+            "pred_area": 89088,
+            "gt_area": 89141
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4687026595792361,
+            "pred_area": 74752,
+            "gt_area": 89095
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "14_sameblue_s250173",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.5712567257221381,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_366",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7087360945667103,
+            "pred_area": 133120,
+            "gt_area": 129388
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.621647306390164,
+            "pred_area": 92160,
+            "gt_area": 98956
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_367",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6229122042607205,
+            "pred_area": 139264,
+            "gt_area": 126681
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4757978441708694,
+            "pred_area": 79872,
+            "gt_area": 101263
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_368",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5909880050505051,
+            "pred_area": 134144,
+            "gt_area": 127949
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.42410662635269075,
+            "pred_area": 79872,
+            "gt_area": 104762
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_369",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5914830502812705,
+            "pred_area": 111616,
+            "gt_area": 126594
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.534382674704175,
+            "pred_area": 97280,
+            "gt_area": 108895
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "14_sameblue_s250173",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.5911131134592751,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_366",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.7087360945667103,
+            "pred_area": 133120,
+            "gt_area": 129388
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.621647306390164,
+            "pred_area": 92160,
+            "gt_area": 98956
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_367",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6555967845389314,
+            "pred_area": 149504,
+            "gt_area": 126681
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5346453033053575,
+            "pred_area": 73728,
+            "gt_area": 101263
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_368",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5914791524906732,
+            "pred_area": 143360,
+            "gt_area": 127949
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.46500039673093707,
+            "pred_area": 79872,
+            "gt_area": 104762
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_369",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6247509269301587,
+            "pred_area": 131072,
+            "gt_area": 126594
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5270489427212686,
+            "pred_area": 86016,
+            "gt_area": 108895
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "03_sameblue_s250118",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.440355357433288,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_091",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.4817782546015355,
+            "pred_area": 44032,
+            "gt_area": 44362
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5223507512298896,
+            "pred_area": 21504,
+            "gt_area": 35744
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_092",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.3794608380179242,
+            "pred_area": 30720,
+            "gt_area": 46087
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.3746067415730337,
+            "pred_area": 25600,
+            "gt_area": 35570
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_093",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.38983920326900284,
+            "pred_area": 32768,
+            "gt_area": 45801
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4239043168577722,
+            "pred_area": 33792,
+            "gt_area": 35377
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_094",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5693969286470398,
+            "pred_area": 56320,
+            "gt_area": 45978
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.38150582527010635,
+            "pred_area": 14336,
+            "gt_area": 34637
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "03_sameblue_s250118",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.47721709182348204,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_091",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.4817782546015355,
+            "pred_area": 44032,
+            "gt_area": 44362
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5223507512298896,
+            "pred_area": 21504,
+            "gt_area": 35744
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_092",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.41765259602428983,
+            "pred_area": 30720,
+            "gt_area": 46087
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.47784679089026916,
+            "pred_area": 28672,
+            "gt_area": 35570
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_093",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.4203188770645001,
+            "pred_area": 28672,
+            "gt_area": 45801
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.4674088589332242,
+            "pred_area": 32768,
+            "gt_area": 35377
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_094",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5167527188838844,
+            "pred_area": 36864,
+            "gt_area": 45978
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.513627886960264,
+            "pred_area": 28672,
+            "gt_area": 34637
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "05_sameblue_s250128",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.6555398396848116,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_141",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6886480623010878,
+            "pred_area": 82944,
+            "gt_area": 82069
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7569492451889841,
+            "pred_area": 107317,
+            "gt_area": 111251
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_142",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5106876635237202,
+            "pred_area": 62464,
+            "gt_area": 90546
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6301429832303619,
+            "pred_area": 120832,
+            "gt_area": 110037
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_143",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.547721418567525,
+            "pred_area": 68608,
+            "gt_area": 89419
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.722789231620182,
+            "pred_area": 116736,
+            "gt_area": 110636
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_144",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6380364341480839,
+            "pred_area": 71680,
+            "gt_area": 88823
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7493436788985474,
+            "pred_area": 121856,
+            "gt_area": 118028
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "05_sameblue_s250128",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.6800084916424733,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_141",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6886480623010878,
+            "pred_area": 82944,
+            "gt_area": 82069
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7569492451889841,
+            "pred_area": 107317,
+            "gt_area": 111251
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_142",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5763223933474388,
+            "pred_area": 69632,
+            "gt_area": 90546
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6862859765486201,
+            "pred_area": 117760,
+            "gt_area": 110037
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_143",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.607500389024327,
+            "pred_area": 65536,
+            "gt_area": 89419
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7425450789165869,
+            "pred_area": 118784,
+            "gt_area": 110636
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_144",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.6331175014282994,
+            "pred_area": 65536,
+            "gt_area": 88823
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7486992863844426,
+            "pred_area": 128000,
+            "gt_area": 118028
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "18_sameblue_s250193",
+    "mode": "anchor",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.5615776280383565,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_466",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5745709621917324,
+            "pred_area": 82944,
+            "gt_area": 95510
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7025814940419933,
+            "pred_area": 88064,
+            "gt_area": 95682
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_467",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.47496318114874814,
+            "pred_area": 89088,
+            "gt_area": 95188
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.5463824233195562,
+            "pred_area": 78848,
+            "gt_area": 98870
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_468",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.467620615627976,
+            "pred_area": 87040,
+            "gt_area": 94807
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.530200594671945,
+            "pred_area": 79872,
+            "gt_area": 98707
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_469",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.47877409240416835,
+            "pred_area": 50176,
+            "gt_area": 94142
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7175276609007324,
+            "pred_area": 94208,
+            "gt_area": 82134
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clip": "18_sameblue_s250193",
+    "mode": "queue",
+    "representation": "frame_centered",
+    "anchor_ids": [
+      1,
+      2
+    ],
+    "visible_queries": 8,
+    "mean_visible_iou": 0.5932373447899699,
+    "absent_queries": 0,
+    "absent_pred_pixels": 0,
+    "frames": [
+      {
+        "frame": 26,
+        "key": "base_466",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.5745709621917324,
+            "pred_area": 82944,
+            "gt_area": 95510
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7025814940419933,
+            "pred_area": 88064,
+            "gt_area": 95682
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "key": "base_467",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.4754686226568867,
+            "pred_area": 76800,
+            "gt_area": 95188
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.621809584620429,
+            "pred_area": 89088,
+            "gt_area": 98870
+          }
+        ]
+      },
+      {
+        "frame": 80,
+        "key": "base_468",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.48837823560486,
+            "pred_area": 68608,
+            "gt_area": 94807
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.6437472549239129,
+            "pred_area": 92160,
+            "gt_area": 98707
+          }
+        ]
+      },
+      {
+        "frame": 106,
+        "key": "base_469",
+        "has_gt": true,
+        "instances": [
+          {
+            "id": 1,
+            "visible_gt": true,
+            "iou": 0.49182222314763724,
+            "pred_area": 49152,
+            "gt_area": 94142
+          },
+          {
+            "id": 2,
+            "visible_gt": true,
+            "iou": 0.7475203811323079,
+            "pred_area": 88064,
+            "gt_area": 82134
+          }
+        ]
+      }
+    ]
+  }
+]

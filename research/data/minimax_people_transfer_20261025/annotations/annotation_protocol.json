@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-25T05:12:04.144717+00:00",
+  "scope": "118 completed clips x 5 native keyframes = 590 frames; no dense annotation claim",
+  "supervision": "visible physical people only; whole visible person carries upper-clothing category; no inferred hidden body",
+  "clothing_labels": {
+    "0": "background",
+    "1": "red",
+    "2": "blue",
+    "3": "gray",
+    "4": "other",
+    "255": "unknown_or_ignore"
+  },
+  "instances": "video-local provisional IDs; uncertain associations flagged; no cross-video identity claim",
+  "source": "native decoded PNG; never use evaluated MiniMax probe predictions to generate labels",
+  "proposal_tools": [
+    "official torchvision FasterRCNN ResNet50 FPN V2 COCO detector",
+    "SAM2.1 Hiera base+"
+  ],
+  "review": "Codex visual review and corrections; user sample audit pending; detector and SAM proposals alone are not reviewed labels",
+  "ambiguities": "small/distant figures, uncertain reflections, overlaps and uncertain identities flagged rather than forced"
+}

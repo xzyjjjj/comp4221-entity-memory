@@ -1,0 +1,290 @@
+{
+  "status": "assistant visually reviewed; pending user audit; see external_visual_review.json",
+  "selection": "two same-clothing clips whose original contact sheets visibly show left-right exchange; selection before inference, not representative random sample",
+  "identities": {
+    "49_multi_s261049": "ID1 curly-haired glasses man; ID2 ponytail woman",
+    "27_multi_s261027": "ID1 dark-haired bearded man; ID2 lighter-haired man"
+  },
+  "frames": [
+    {
+      "clip": "49_multi_s261049",
+      "frame": 0,
+      "source_sha256": "33923c1a9707df1a4c8ce0750f93b526aea4be80b7f8e6026e70670cb1a124f4",
+      "boxes_336x192": [
+        [
+          65,
+          0,
+          130,
+          192
+        ],
+        [
+          202,
+          0,
+          259,
+          192
+        ]
+      ],
+      "sam_scores": [
+        0.9773771166801453,
+        0.9726789593696594
+      ],
+      "overlap_ignored": 0,
+      "areas": [
+        106098,
+        84247
+      ]
+    },
+    {
+      "clip": "49_multi_s261049",
+      "frame": 26,
+      "source_sha256": "b7b68134ccd4dbec487c40ff0718b4fe7a6ec21ec73a41abbc8b1884cfdb1a2e",
+      "boxes_336x192": [
+        [
+          92,
+          0,
+          160,
+          192
+        ],
+        [
+          193,
+          0,
+          254,
+          192
+        ]
+      ],
+      "sam_scores": [
+        0.982417106628418,
+        0.955325722694397
+      ],
+      "overlap_ignored": 9,
+      "areas": [
+        103114,
+        91260
+      ]
+    },
+    {
+      "clip": "49_multi_s261049",
+      "frame": 53,
+      "source_sha256": "fe2b429309b0205624e88819c325d45bdb8501bc732658d7c76e47ef8976f570",
+      "boxes_336x192": [
+        [
+          133,
+          0,
+          190,
+          192
+        ],
+        [
+          174,
+          10,
+          219,
+          192
+        ]
+      ],
+      "sam_scores": [
+        0.9820683598518372,
+        0.9776645302772522
+      ],
+      "overlap_ignored": 0,
+      "areas": [
+        100785,
+        77309
+      ]
+    },
+    {
+      "clip": "49_multi_s261049",
+      "frame": 80,
+      "source_sha256": "9d9eed57b64ef8ba444a84d1fdba88c55e79ecbc1cabff44b5f9091904b38723",
+      "boxes_336x192": [
+        [
+          166,
+          0,
+          224,
+          192
+        ],
+        [
+          126,
+          10,
+          178,
+          192
+        ]
+      ],
+      "sam_scores": [
+        0.9817723035812378,
+        0.9800470471382141
+      ],
+      "overlap_ignored": 0,
+      "areas": [
+        103532,
+        76311
+      ]
+    },
+    {
+      "clip": "49_multi_s261049",
+      "frame": 106,
+      "source_sha256": "12060003941a851d5da637f3682ad440ad8e4fe1771f2633e1a1519d667f2829",
+      "boxes_336x192": [
+        [
+          196,
+          0,
+          261,
+          192
+        ],
+        [
+          95,
+          0,
+          145,
+          192
+        ]
+      ],
+      "sam_scores": [
+        0.9739436507225037,
+        0.9822741150856018
+      ],
+      "overlap_ignored": 1,
+      "areas": [
+        99736,
+        85935
+      ]
+    },
+    {
+      "clip": "27_multi_s261027",
+      "frame": 0,
+      "source_sha256": "f872fefa80acef87d40ece21d67c3cf3ac6c1a6b6f188e8d90915f8146c4a30d",
+      "boxes_336x192": [
+        [
+          42,
+          14,
+          121,
+          192
+        ],
+        [
+          219,
+          6,
+          295,
+          192
+        ]
+      ],
+      "sam_scores": [
+        0.987033486366272,
+        0.9897128343582153
+      ],
+      "overlap_ignored": 0,
+      "areas": [
+        126226,
+        135408
+      ]
+    },
+    {
+      "clip": "27_multi_s261027",
+      "frame": 26,
+      "source_sha256": "778c1c2190290b4f751ffb3eeea527cd109a37b21ff1581fd54dc00c34a3d570",
+      "boxes_336x192": [
+        [
+          76,
+          14,
+          146,
+          192
+        ],
+        [
+          206,
+          9,
+          281,
+          192
+        ]
+      ],
+      "sam_scores": [
+        0.9913308620452881,
+        0.9905589818954468
+      ],
+      "overlap_ignored": 0,
+      "areas": [
+        117549,
+        149561
+      ]
+    },
+    {
+      "clip": "27_multi_s261027",
+      "frame": 53,
+      "source_sha256": "d010303bb09141fdbeabf9e0f52bc4a2afe6e9addbd128e53548853f3cb33376",
+      "boxes_336x192": [
+        [
+          114,
+          15,
+          177,
+          192
+        ],
+        [
+          157,
+          5,
+          238,
+          192
+        ]
+      ],
+      "sam_scores": [
+        0.985004186630249,
+        0.9869933128356934
+      ],
+      "overlap_ignored": 0,
+      "areas": [
+        120627,
+        134098
+      ]
+    },
+    {
+      "clip": "27_multi_s261027",
+      "frame": 80,
+      "source_sha256": "aa0f895d9a9ef1189ad8207fbb2c7c6de90fcd5a4cec3a17dc0c055b8e3c6f54",
+      "boxes_336x192": [
+        [
+          179,
+          18,
+          233,
+          192
+        ],
+        [
+          125,
+          7,
+          202,
+          192
+        ]
+      ],
+      "sam_scores": [
+        0.9802871346473694,
+        0.983445942401886
+      ],
+      "overlap_ignored": 0,
+      "areas": [
+        70701,
+        145697
+      ]
+    },
+    {
+      "clip": "27_multi_s261027",
+      "frame": 106,
+      "source_sha256": "a758a1bb9469f488ae55f6cbbafbf93062d20d98d39ffb5fc88818e42ae777ca",
+      "boxes_336x192": [
+        [
+          210,
+          16,
+          280,
+          192
+        ],
+        [
+          88,
+          9,
+          170,
+          192
+        ]
+      ],
+      "sam_scores": [
+        0.9870081543922424,
+        0.9875754117965698
+      ],
+      "overlap_ignored": 0,
+      "areas": [
+        121140,
+        130558
+      ]
+    }
+  ]
+}

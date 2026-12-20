@@ -1,0 +1,38 @@
+{
+  "chosen": {
+    "connected": {
+      "bandwidth": null,
+      "min_cells": 64,
+      "pq": 0.6135914313609259
+    },
+    "embedding": {
+      "bandwidth": 1.0,
+      "min_cells": 64,
+      "pq": 0.6532398543407735
+    }
+  },
+  "criterion": "maximum pooled instance PQ on validation only, first grid entry breaks ties",
+  "validation_clips": [
+    "00_park_s250100",
+    "15_park_s250175",
+    "04_park_s250120",
+    "22_park_s250210",
+    "11_table_s250156",
+    "08_table_s250141",
+    "21_table_s250206",
+    "22_table_s250211",
+    "16_occlusion_s250182",
+    "11_occlusion_s250157",
+    "21_occlusion_s250207",
+    "00_occlusion_s250102",
+    "13_sameblue_s250168",
+    "01_sameblue_s250108",
+    "11_sameblue_s250158",
+    "02_sameblue_s250113",
+    "11_empty_s250159",
+    "10_empty_s250154",
+    "04_empty_s250124",
+    "13_empty_s250169"
+  ],
+  "test_not_used": true
+}

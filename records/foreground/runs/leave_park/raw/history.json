@@ -1,0 +1,102 @@
+[
+  {
+    "fold": "leave_park",
+    "mode": "raw",
+    "epoch": 1,
+    "train_loss": 0.2218750057679608,
+    "validation_loss": 0.11727151253115148,
+    "best_epoch": 1,
+    "elapsed_seconds": 0.302576394751668,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "leave_park",
+    "mode": "raw",
+    "epoch": 2,
+    "train_loss": 0.09369695558799791,
+    "validation_loss": 0.10728971039251764,
+    "best_epoch": 2,
+    "elapsed_seconds": 0.6153428768739104,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "leave_park",
+    "mode": "raw",
+    "epoch": 3,
+    "train_loss": 0.079925663418953,
+    "validation_loss": 0.10583970303055075,
+    "best_epoch": 3,
+    "elapsed_seconds": 0.9338931338861585,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "leave_park",
+    "mode": "raw",
+    "epoch": 4,
+    "train_loss": 0.07234838833385801,
+    "validation_loss": 0.10334880958365403,
+    "best_epoch": 4,
+    "elapsed_seconds": 1.2613784009590745,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "leave_park",
+    "mode": "raw",
+    "epoch": 5,
+    "train_loss": 0.06692515916627559,
+    "validation_loss": 0.1059364553235569,
+    "best_epoch": 4,
+    "elapsed_seconds": 1.5579404858872294,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "leave_park",
+    "mode": "raw",
+    "epoch": 6,
+    "train_loss": 0.06290611822419719,
+    "validation_loss": 0.10747412662513028,
+    "best_epoch": 4,
+    "elapsed_seconds": 1.884950271807611,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "leave_park",
+    "mode": "raw",
+    "epoch": 7,
+    "train_loss": 0.0600755824880236,
+    "validation_loss": 0.10728338288050904,
+    "best_epoch": 4,
+    "elapsed_seconds": 2.2187092658132315,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "leave_park",
+    "mode": "raw",
+    "epoch": 8,
+    "train_loss": 0.05766173193414458,
+    "validation_loss": 0.10715765721088495,
+    "best_epoch": 4,
+    "elapsed_seconds": 2.541951551102102,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "leave_park",
+    "mode": "raw",
+    "epoch": 9,
+    "train_loss": 0.05533796863380916,
+    "validation_loss": 0.10852310129982283,
+    "best_epoch": 4,
+    "elapsed_seconds": 2.8655980839394033,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "leave_park",
+    "mode": "raw",
+    "epoch": 10,
+    "train_loss": 0.05355164167255406,
+    "validation_loss": 0.10962827376929198,
+    "best_epoch": 4,
+    "elapsed_seconds": 3.194967582821846,
+    "peak_gpu_gib": 12.538877010345459
+  }
+]

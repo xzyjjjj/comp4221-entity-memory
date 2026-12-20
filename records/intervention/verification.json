@@ -1,0 +1,128 @@
+{
+  "dose_b0": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_rear",
+      "blue": "near_front",
+      "repair": false
+    },
+    "seconds": 1181.1935589918867
+  },
+  "dose_b4": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_rear",
+      "blue": "near_front",
+      "repair": false
+    },
+    "seconds": 1181.0361079289578
+  },
+  "baseline_replay": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_rear",
+      "blue": "near_front",
+      "repair": false
+    },
+    "seconds": 1181.1253879219294
+  },
+  "dose_b2": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_rear",
+      "blue": "near_front",
+      "repair": false
+    },
+    "seconds": 1186.0541515001096
+  },
+  "early_l24_b4": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_front",
+      "blue": "far_side",
+      "gray": "near_rear",
+      "repair": false,
+      "note": "red corrected, blue still wrong; not a successful repair"
+    },
+    "seconds": 1181.0680335978977
+  },
+  "mid_l5_b4": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_rear",
+      "blue": "near_front",
+      "repair": false
+    },
+    "seconds": 1186.0540751093067
+  },
+  "mid_l3_b4": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_rear",
+      "blue": "near_front",
+      "repair": false
+    },
+    "seconds": 1186.074763796758
+  },
+  "full_l5_b4": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_rear",
+      "blue": "near_front",
+      "repair": false
+    },
+    "seconds": 1186.0643332130276
+  },
+  "early_l24_b2": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_rear",
+      "blue": "near_front",
+      "repair": false
+    },
+    "seconds": 1181.1831975886598
+  },
+  "clean_early_l24_b4": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_front",
+      "blue": "near_rear",
+      "gray": "far_side",
+      "repair": true,
+      "note": "Correct clothing-role door exits throughout sampled exit sequence; manual source ROI, seed42 only; clothing detail and face identity preservation not established"
+    },
+    "seconds": 1181.090448148083
+  },
+  "early0_8_l24_b4": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_front",
+      "blue": "far_side",
+      "gray": "near_rear",
+      "repair": false,
+      "note": "red corrected, blue still wrong; not a successful repair"
+    },
+    "seconds": 1186.1864120741375
+  },
+  "clean_early_l24_b2": {
+    "decoded_frames": 192,
+    "audit_coverage_passed": true,
+    "visual_review": {
+      "red": "near_rear",
+      "blue": "near_front",
+      "repair": false
+    },
+    "seconds": 1186.0503973038867
+  }
+}

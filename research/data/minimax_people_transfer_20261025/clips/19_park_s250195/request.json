@@ -1,0 +1,17 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3",
+  "task": "t2va",
+  "prompt": "Create a 4-second 16:9 video. Photorealistic live-action video, a single continuous shot, no cuts or time jumps. Fixed medium-wide camera at adult chest height. Show the full scene and all intended people clearly at the beginning. Natural anatomy, coherent motion, stable faces and clothes, realistic lighting. No text, subtitles, logos, watermarks, or music. Quiet natural location ambience. Location: an open riverside park with a straight walking path, in soft overcast daylight. Exactly two fictional adult people of distinct appearances. Person A wears a bright red jacket and light beige trousers; person B wears a vivid blue jacket and dark trousers. At the start A is on the left, B on the right. They walk naturally toward each other along the path, pass one another near the center, and continue until they exchange image sides. Keep both bodies visible except for brief overlap while passing. No other people.",
+  "seconds": 4,
+  "conditions": [],
+  "target": {
+    "short_edge": 768,
+    "aspect_ratio": "16:9",
+    "duration_seconds": 4
+  },
+  "num_outputs_per_prompt": 1,
+  "num_inference_steps": 50,
+  "flow_shift": 12.0,
+  "audio_flow_shift": 3.0,
+  "seed": 250195
+}

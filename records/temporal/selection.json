@@ -1,0 +1,123 @@
+{
+  "representation": "frame_centered",
+  "validation_retrieval_scores": {
+    "raw": 0.9447852760736196,
+    "frame_centered": 0.9631901840490797,
+    "standardized": 0.9202453987730062
+  },
+  "tracking_gates": {
+    "position": 0.5,
+    "anchor": 0.4,
+    "memory": 0.4
+  },
+  "validation_tracking_grid": [
+    {
+      "method": "position",
+      "gate": 0.1,
+      "idtp": 104,
+      "idfp": 65,
+      "idfn": 70,
+      "gt_instances": 174,
+      "pred_instances": 169,
+      "switches": 29,
+      "switch_opportunities": 100,
+      "idf1": 0.6064139941690962
+    },
+    {
+      "method": "position",
+      "gate": 0.25,
+      "idtp": 114,
+      "idfp": 55,
+      "idfn": 60,
+      "gt_instances": 174,
+      "pred_instances": 169,
+      "switches": 14,
+      "switch_opportunities": 100,
+      "idf1": 0.6647230320699709
+    },
+    {
+      "method": "position",
+      "gate": 0.5,
+      "idtp": 117,
+      "idfp": 52,
+      "idfn": 57,
+      "gt_instances": 174,
+      "pred_instances": 169,
+      "switches": 14,
+      "switch_opportunities": 100,
+      "idf1": 0.6822157434402333
+    },
+    {
+      "method": "anchor",
+      "gate": 0.2,
+      "idtp": 109,
+      "idfp": 60,
+      "idfn": 65,
+      "gt_instances": 174,
+      "pred_instances": 169,
+      "switches": 32,
+      "switch_opportunities": 100,
+      "idf1": 0.6355685131195336
+    },
+    {
+      "method": "anchor",
+      "gate": 0.4,
+      "idtp": 139,
+      "idfp": 30,
+      "idfn": 35,
+      "gt_instances": 174,
+      "pred_instances": 169,
+      "switches": 3,
+      "switch_opportunities": 100,
+      "idf1": 0.8104956268221575
+    },
+    {
+      "method": "anchor",
+      "gate": 0.6,
+      "idtp": 139,
+      "idfp": 30,
+      "idfn": 35,
+      "gt_instances": 174,
+      "pred_instances": 169,
+      "switches": 3,
+      "switch_opportunities": 100,
+      "idf1": 0.8104956268221575
+    },
+    {
+      "method": "memory",
+      "gate": 0.2,
+      "idtp": 114,
+      "idfp": 55,
+      "idfn": 60,
+      "gt_instances": 174,
+      "pred_instances": 169,
+      "switches": 25,
+      "switch_opportunities": 100,
+      "idf1": 0.6647230320699709
+    },
+    {
+      "method": "memory",
+      "gate": 0.4,
+      "idtp": 133,
+      "idfp": 36,
+      "idfn": 41,
+      "gt_instances": 174,
+      "pred_instances": 169,
+      "switches": 4,
+      "switch_opportunities": 100,
+      "idf1": 0.7755102040816326
+    },
+    {
+      "method": "memory",
+      "gate": 0.6,
+      "idtp": 133,
+      "idfp": 36,
+      "idfn": 41,
+      "gt_instances": 174,
+      "pred_instances": 169,
+      "switches": 4,
+      "switch_opportunities": 100,
+      "idf1": 0.7755102040816326
+    }
+  ]
+}

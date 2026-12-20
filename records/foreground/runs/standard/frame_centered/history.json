@@ -1,0 +1,122 @@
+[
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 1,
+    "train_loss": 0.231810545584063,
+    "validation_loss": 0.12628289884926205,
+    "best_epoch": 1,
+    "elapsed_seconds": 0.42751120729371905,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 2,
+    "train_loss": 0.10162834854327016,
+    "validation_loss": 0.11302369156107886,
+    "best_epoch": 2,
+    "elapsed_seconds": 0.8676225300878286,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 3,
+    "train_loss": 0.0852271165337314,
+    "validation_loss": 0.10672940095463293,
+    "best_epoch": 3,
+    "elapsed_seconds": 1.3055606102570891,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 4,
+    "train_loss": 0.07668374252011785,
+    "validation_loss": 0.10582381951283297,
+    "best_epoch": 4,
+    "elapsed_seconds": 1.7233642842620611,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 5,
+    "train_loss": 0.07089279075075205,
+    "validation_loss": 0.10651412852430965,
+    "best_epoch": 4,
+    "elapsed_seconds": 2.146695100236684,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 6,
+    "train_loss": 0.06681008591543135,
+    "validation_loss": 0.10415138026403019,
+    "best_epoch": 6,
+    "elapsed_seconds": 2.581910607405007,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 7,
+    "train_loss": 0.06335046507593438,
+    "validation_loss": 0.10664869934550707,
+    "best_epoch": 6,
+    "elapsed_seconds": 3.0087794763967395,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 8,
+    "train_loss": 0.060712405105205244,
+    "validation_loss": 0.1073065972454017,
+    "best_epoch": 6,
+    "elapsed_seconds": 3.429169519338757,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 9,
+    "train_loss": 0.05859129690081012,
+    "validation_loss": 0.10631985430687693,
+    "best_epoch": 6,
+    "elapsed_seconds": 3.848847643006593,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 10,
+    "train_loss": 0.05659045655309113,
+    "validation_loss": 0.10724343192984934,
+    "best_epoch": 6,
+    "elapsed_seconds": 4.275289798155427,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 11,
+    "train_loss": 0.05492381227708485,
+    "validation_loss": 0.1093803023426904,
+    "best_epoch": 6,
+    "elapsed_seconds": 4.690455115400255,
+    "peak_gpu_gib": 12.538877010345459
+  },
+  {
+    "fold": "standard",
+    "mode": "frame_centered",
+    "epoch": 12,
+    "train_loss": 0.05347574022323442,
+    "validation_loss": 0.11035653794290722,
+    "best_epoch": 6,
+    "elapsed_seconds": 5.12576362118125,
+    "peak_gpu_gib": 12.538877010345459
+  }
+]

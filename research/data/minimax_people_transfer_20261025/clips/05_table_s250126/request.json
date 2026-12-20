@@ -1,0 +1,17 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3",
+  "task": "t2va",
+  "prompt": "Create a 4-second 16:9 video. Photorealistic live-action video, a single continuous shot, no cuts or time jumps. Fixed medium-wide camera at adult chest height. Show the full scene and all intended people clearly at the beginning. Natural anatomy, coherent motion, stable faces and clothes, realistic lighting. No text, subtitles, logos, watermarks, or music. Quiet natural location ambience. Location: a modest community center meeting room, lit by bright diffuse daylight through windows. Exactly three fictional adults: a red-shirted person wearing dark trousers, a blue-shirted person wearing light beige trousers, and a gray-shirted person wearing dark trousers. The blue-shirted person stands on the right side of a table while the other two sit on chairs. They talk quietly with small natural hand gestures; no one changes seats. The table partly occludes their lower bodies. All heads and torsos remain visible. No other people.",
+  "seconds": 4,
+  "conditions": [],
+  "target": {
+    "short_edge": 768,
+    "aspect_ratio": "16:9",
+    "duration_seconds": 4
+  },
+  "num_outputs_per_prompt": 1,
+  "num_inference_steps": 50,
+  "flow_shift": 12.0,
+  "audio_flow_shift": 3.0,
+  "seed": 250126
+}

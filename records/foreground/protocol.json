@@ -1,0 +1,37 @@
+{
+  "task": "visible real-person binary segmentation from frozen activation; no identity or 128-dimensional model",
+  "feature": "DiT block24, zero-based step48, 5376 dimensions; nominal frame mapping",
+  "representations": [
+    "raw",
+    "frame_centered"
+  ],
+  "head": "5376 -> Linear32 -> GELU -> Linear16; 4x4 spatial subcells per 32px token",
+  "output": "96x168 person-probability grid, nearest upsampled to 768x1344; no ground-truth region given as input",
+  "labels": "foreground 1, background 0, ignore 255; visible bodies only, all clothing and instance IDs included",
+  "targets": "native 8x8-cell foreground and valid-pixel counts; fractional BCE targets, ignore weighted out",
+  "normalization": "per-channel mean and std fit only on training videos, separately per fold and input mode; frame centering precedes normalization",
+  "loss": "BCEWithLogits, train-only negative/positive pixel ratio as pos_weight, valid-pixel weights",
+  "selection": "minimum validation weighted BCE; fixed probability threshold 0.5; no test tuning",
+  "epochs": 40,
+  "early_stopping_patience": 6,
+  "batch_tokens": 2048,
+  "seed": 42,
+  "optimizer": "AdamW lr=0.001, weight_decay=0.0001",
+  "split_seed": 20261026,
+  "standard_videos": {
+    "train": 78,
+    "validation": 20,
+    "test": 20
+  },
+  "folds": [
+    "standard",
+    "leave_park",
+    "leave_table",
+    "leave_occlusion",
+    "leave_sameblue"
+  ],
+  "evaluation": "native-pixel TP/FP/FN/TN computed exactly from per-subcell counts; first aggregate frames within video then equally average videos; foreground IoU only videos with foreground, empty FP area on videos with no foreground",
+  "external_test": "expansion_20261026, not read by training or model selection",
+  "limitations": "existing videos were previously inspected in diagnostic experiments; standard test is not a fully blind new-data benchmark; fixed layer and diffusion step",
+  "annotation_manifest_sha256": "b8c55cba902cc7623eb1130ef4ca5396440af89f222a881e97bc2ca781d296cc"
+}

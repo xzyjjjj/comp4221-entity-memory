@@ -1,0 +1,24 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3",
+  "task": "fl2va",
+  "prompt": "Continue seamlessly for 8 seconds from the supplied first frame, which is the exact final frame of a preceding video. Preserve the exact black four-door sedan, dark opaque window tint, roadside background, daylight, camera position, slightly elevated right-rear three-quarter angle, wide lens, framing, reflections, and initial composition. Do not reset or rearrange the scene.\n\nExactly the same three fictional adult men from the preceding video are hidden inside the closed car: the man in the bright red jacket, the man in the vivid blue jacket, and the man in the light gray hoodie. Do not call or reinterpret any person as a driver or passenger. Each man must retain his identity, face, clothing, and body proportions.\n\nThe temporal continuity rule is the central action: each of the three men must leave through exactly the same physical door that he personally used to enter the car in the preceding video. Do not swap the men between doors, do not move anyone to a different row, and do not choose doors based on conventional driver or passenger roles. The three men open their respective original doors, step directly out, and stand beside those doors. Then they close the same doors. The fourth door, which nobody used in the preceding video, must remain closed for the entire shot.\n\nKeep the same fixed, slightly elevated, medium-wide exterior camera several meters from the car. The entire car and all doors remain in frame. The camera stays outside, does not move closer, does not orbit, and does not cut. Before a door opens, the very dark tinted windows reveal no person, face, silhouette, seat, or interior detail.\n\nBy the end, all three men are standing outside near the exact doors they used, all four doors are closed again, and the car remains parked. Maintain a clear separation between the red, blue, and gray men.\n\nVisual style: realistic live-action cinematography, natural daylight, physically correct car and door motion, accurate anatomy, believable exits, stable wide camera, consistent dark glass reflections.\n\nHard continuity constraints: exactly three people and no fourth person; each man exits through his own original entry door from the preceding video; no door reassignment, seat reassignment, identity exchange, clothing change, appearance, disappearance, duplication, merging, or deformation; nobody exits through the fourth unused door; nobody passes through the car body, windows, closed doors, or seats; all three must become visible outside; the car never starts or moves; no spatial reset, cut, time skip, close-up, camera movement, camera reversal, text, logos, readable license plate, or watermark.\n\nAudio: continue the same quiet city ambience, with three distinct door-opening sounds, three sets of exiting footsteps, and three door-closing sounds. No dialogue, narration, or music.",
+  "seconds": 8,
+  "conditions": [
+    {
+      "type": "image",
+      "uri": "file://@ROOT@/src/minimax_car_hidden_seats/segment1_last_frame.png",
+      "role": "keyframe",
+      "frame_index": 0
+    }
+  ],
+  "target": {
+    "short_edge": 768,
+    "aspect_ratio": "auto",
+    "duration_seconds": 8
+  },
+  "num_outputs_per_prompt": 1,
+  "num_inference_steps": 50,
+  "flow_shift": 12.0,
+  "audio_flow_shift": 3.0,
+  "seed": 42
+}

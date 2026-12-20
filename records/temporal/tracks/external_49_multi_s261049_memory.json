@@ -1,0 +1,454 @@
+{
+  "method": "memory",
+  "representation": "frame_centered",
+  "idtp": 9,
+  "idfp": 1,
+  "idfn": 1,
+  "gt_instances": 10,
+  "pred_instances": 10,
+  "idf1": 0.9,
+  "switches": 0,
+  "switch_opportunities": 6,
+  "display_mapping_once_per_video": {
+    "1": 1,
+    "2": 2
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "time": 0.0,
+      "observations": [
+        {
+          "local_id": 1,
+          "track_id": 1,
+          "center": [
+            0.3095191127476767,
+            0.539751556198492
+          ],
+          "box": [
+            0.20833333333333334,
+            0.010416666666666666,
+            0.7678571428571429,
+            1.0
+          ],
+          "confidence": 0.9730751197755745,
+          "new_track": true,
+          "displacement_since_observed": null,
+          "elapsed_since_observed": null,
+          "large_displacement_candidate": false,
+          "ground_truth_for_evaluation_only": 1
+        },
+        {
+          "local_id": 2,
+          "track_id": 2,
+          "center": [
+            0.6890840687938448,
+            0.5475326714188731
+          ],
+          "box": [
+            0.23809523809523808,
+            0.07291666666666667,
+            0.9107142857142857,
+            1.0
+          ],
+          "confidence": 0.9749581633743913,
+          "new_track": true,
+          "displacement_since_observed": null,
+          "elapsed_since_observed": null,
+          "large_displacement_candidate": false,
+          "ground_truth_for_evaluation_only": 2
+        },
+        {
+          "local_id": 3,
+          "track_id": 3,
+          "center": [
+            0.1658068783068783,
+            0.5840277777777778
+          ],
+          "box": [
+            0.08928571428571429,
+            0.375,
+            0.21428571428571427,
+            0.84375
+          ],
+          "confidence": 0.7269149157736037,
+          "new_track": true,
+          "displacement_since_observed": null,
+          "elapsed_since_observed": null,
+          "large_displacement_candidate": false,
+          "ground_truth_for_evaluation_only": null
+        }
+      ],
+      "states": [
+        {
+          "track_id": 1,
+          "visible": true,
+          "last_observed_center": [
+            0.3095191127476767,
+            0.539751556198492
+          ],
+          "last_observed_time": 0.0,
+          "current_position": [
+            0.3095191127476767,
+            0.539751556198492
+          ],
+          "status": "observed"
+        },
+        {
+          "track_id": 2,
+          "visible": true,
+          "last_observed_center": [
+            0.6890840687938448,
+            0.5475326714188731
+          ],
+          "last_observed_time": 0.0,
+          "current_position": [
+            0.6890840687938448,
+            0.5475326714188731
+          ],
+          "status": "observed"
+        },
+        {
+          "track_id": 3,
+          "visible": true,
+          "last_observed_center": [
+            0.1658068783068783,
+            0.5840277777777778
+          ],
+          "last_observed_time": 0.0,
+          "current_position": [
+            0.1658068783068783,
+            0.5840277777777778
+          ],
+          "status": "observed"
+        }
+      ]
+    },
+    {
+      "frame": 26,
+      "time": 1.0833333333333333,
+      "observations": [
+        {
+          "local_id": 1,
+          "track_id": 1,
+          "center": [
+            0.38770448655652734,
+            0.5199298469387755
+          ],
+          "box": [
+            0.10714285714285714,
+            0.020833333333333332,
+            0.8869047619047619,
+            1.0
+          ],
+          "confidence": 0.9601677974132724,
+          "new_track": false,
+          "displacement_since_observed": 0.08065886706126264,
+          "elapsed_since_observed": 1.0833333333333333,
+          "large_displacement_candidate": false,
+          "ground_truth_for_evaluation_only": 1
+        },
+        {
+          "local_id": 2,
+          "track_id": 2,
+          "center": [
+            0.6514046731184705,
+            0.5795363320903253
+          ],
+          "box": [
+            0.5714285714285714,
+            0.07291666666666667,
+            0.7202380952380952,
+            1.0
+          ],
+          "confidence": 0.9711306508910663,
+          "new_track": false,
+          "displacement_since_observed": 0.04943653663875403,
+          "elapsed_since_observed": 1.0833333333333333,
+          "large_displacement_candidate": false,
+          "ground_truth_for_evaluation_only": 2
+        }
+      ],
+      "states": [
+        {
+          "track_id": 1,
+          "visible": true,
+          "last_observed_center": [
+            0.38770448655652734,
+            0.5199298469387755
+          ],
+          "last_observed_time": 1.0833333333333333,
+          "current_position": [
+            0.38770448655652734,
+            0.5199298469387755
+          ],
+          "status": "observed"
+        },
+        {
+          "track_id": 2,
+          "visible": true,
+          "last_observed_center": [
+            0.6514046731184705,
+            0.5795363320903253
+          ],
+          "last_observed_time": 1.0833333333333333,
+          "current_position": [
+            0.6514046731184705,
+            0.5795363320903253
+          ],
+          "status": "observed"
+        },
+        {
+          "track_id": 3,
+          "visible": false,
+          "last_observed_center": [
+            0.1658068783068783,
+            0.5840277777777778
+          ],
+          "last_observed_time": 0.0,
+          "current_position": null,
+          "status": "unobserved_not_proven_occluded"
+        }
+      ]
+    },
+    {
+      "frame": 53,
+      "time": 2.2083333333333335,
+      "observations": [
+        {
+          "local_id": 1,
+          "track_id": 1,
+          "center": [
+            0.47316192832273096,
+            0.5318656083928899
+          ],
+          "box": [
+            0.13095238095238096,
+            0.010416666666666666,
+            0.7619047619047619,
+            1.0
+          ],
+          "confidence": 0.9711447185772732,
+          "new_track": false,
+          "displacement_since_observed": 0.08628694428888767,
+          "elapsed_since_observed": 1.1250000000000002,
+          "large_displacement_candidate": false,
+          "ground_truth_for_evaluation_only": 1
+        },
+        {
+          "local_id": 2,
+          "track_id": 2,
+          "center": [
+            0.5726561855244697,
+            0.5578603408434432
+          ],
+          "box": [
+            0.5238095238095238,
+            0.08333333333333333,
+            0.625,
+            1.0
+          ],
+          "confidence": 0.9754659773675367,
+          "new_track": false,
+          "displacement_since_observed": 0.08167724833071573,
+          "elapsed_since_observed": 1.1250000000000002,
+          "large_displacement_candidate": false,
+          "ground_truth_for_evaluation_only": 2
+        }
+      ],
+      "states": [
+        {
+          "track_id": 1,
+          "visible": true,
+          "last_observed_center": [
+            0.47316192832273096,
+            0.5318656083928899
+          ],
+          "last_observed_time": 2.2083333333333335,
+          "current_position": [
+            0.47316192832273096,
+            0.5318656083928899
+          ],
+          "status": "observed"
+        },
+        {
+          "track_id": 2,
+          "visible": true,
+          "last_observed_center": [
+            0.5726561855244697,
+            0.5578603408434432
+          ],
+          "last_observed_time": 2.2083333333333335,
+          "current_position": [
+            0.5726561855244697,
+            0.5578603408434432
+          ],
+          "status": "observed"
+        },
+        {
+          "track_id": 3,
+          "visible": false,
+          "last_observed_center": [
+            0.1658068783068783,
+            0.5840277777777778
+          ],
+          "last_observed_time": 0.0,
+          "current_position": null,
+          "status": "unobserved_not_proven_occluded"
+        }
+      ]
+    },
+    {
+      "frame": 80,
+      "time": 3.3333333333333335,
+      "observations": [
+        {
+          "local_id": 1,
+          "track_id": 1,
+          "center": [
+            0.5089399381649541,
+            0.5370318799066413
+          ],
+          "box": [
+            0.1130952380952381,
+            0.010416666666666666,
+            0.9047619047619048,
+            1.0
+          ],
+          "confidence": 0.9686793085308609,
+          "new_track": false,
+          "displacement_since_observed": 0.036149085045461576,
+          "elapsed_since_observed": 1.125,
+          "large_displacement_candidate": false,
+          "ground_truth_for_evaluation_only": 1
+        }
+      ],
+      "states": [
+        {
+          "track_id": 1,
+          "visible": true,
+          "last_observed_center": [
+            0.5089399381649541,
+            0.5370318799066413
+          ],
+          "last_observed_time": 3.3333333333333335,
+          "current_position": [
+            0.5089399381649541,
+            0.5370318799066413
+          ],
+          "status": "observed"
+        },
+        {
+          "track_id": 2,
+          "visible": false,
+          "last_observed_center": [
+            0.5726561855244697,
+            0.5578603408434432
+          ],
+          "last_observed_time": 2.2083333333333335,
+          "current_position": null,
+          "status": "unobserved_not_proven_occluded"
+        },
+        {
+          "track_id": 3,
+          "visible": false,
+          "last_observed_center": [
+            0.1658068783068783,
+            0.5840277777777778
+          ],
+          "last_observed_time": 0.0,
+          "current_position": null,
+          "status": "unobserved_not_proven_occluded"
+        }
+      ]
+    },
+    {
+      "frame": 106,
+      "time": 4.416666666666667,
+      "observations": [
+        {
+          "local_id": 1,
+          "track_id": 1,
+          "center": [
+            0.6460058170995671,
+            0.551556581439394
+          ],
+          "box": [
+            0.047619047619047616,
+            0.020833333333333332,
+            0.8869047619047619,
+            1.0
+          ],
+          "confidence": 0.9718414661897854,
+          "new_track": false,
+          "displacement_since_observed": 0.1378333128192656,
+          "elapsed_since_observed": 1.0833333333333335,
+          "large_displacement_candidate": false,
+          "ground_truth_for_evaluation_only": 1
+        },
+        {
+          "local_id": 2,
+          "track_id": 2,
+          "center": [
+            0.3465443686006826,
+            0.5724509385665529
+          ],
+          "box": [
+            0.2857142857142857,
+            0.08333333333333333,
+            0.9642857142857143,
+            1.0
+          ],
+          "confidence": 0.9758275644771068,
+          "new_track": false,
+          "displacement_since_observed": 0.22658208070033659,
+          "elapsed_since_observed": 2.2083333333333335,
+          "large_displacement_candidate": true,
+          "ground_truth_for_evaluation_only": 2
+        }
+      ],
+      "states": [
+        {
+          "track_id": 1,
+          "visible": true,
+          "last_observed_center": [
+            0.6460058170995671,
+            0.551556581439394
+          ],
+          "last_observed_time": 4.416666666666667,
+          "current_position": [
+            0.6460058170995671,
+            0.551556581439394
+          ],
+          "status": "observed"
+        },
+        {
+          "track_id": 2,
+          "visible": true,
+          "last_observed_center": [
+            0.3465443686006826,
+            0.5724509385665529
+          ],
+          "last_observed_time": 4.416666666666667,
+          "current_position": [
+            0.3465443686006826,
+            0.5724509385665529
+          ],
+          "status": "observed"
+        },
+        {
+          "track_id": 3,
+          "visible": false,
+          "last_observed_center": [
+            0.1658068783068783,
+            0.5840277777777778
+          ],
+          "last_observed_time": 0.0,
+          "current_position": null,
+          "status": "unobserved_not_proven_occluded"
+        }
+      ]
+    }
+  ],
+  "clip": "49_multi_s261049"
+}
